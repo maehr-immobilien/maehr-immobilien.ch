@@ -1,12 +1,26 @@
 <!DOCTYPE html>
-<html>
+<html lang="de-ch">
 
 <head>
   <meta charset="UTF-8" />
+  <title>Homepage der Mähr Immobilien AG</title>
+  <meta name="description"
+    content="Die Firma Mähr Immobilien AG mit Sitz in St. Gallen ist zu 100% in Familienbesitz. Sie wird von Alma und Robert Mähr geleitet.">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta property="og:title" content="Mähr Immobilien AG">
+  <meta property="og:type" content="Homepage">
+  <meta property="og:url" content="https://maehr-immobilien.ch/">
+  <meta property="og:image" content="https://maehr-immobilien.ch/img/hero_1.avif">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#6B2737">
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css"
     referrerpolicy="no-referrer" /> -->
+  <script src="https://unpkg.com/@botpoison/browser" async></script>
+
   <script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/1.5.5/flowbite.js"
     integrity="sha512-lSxnJNKWGNnJI/N7MqwyK32+OToXiGK9KWm2ZTcZ3F1hMYmrYYbI1JvkZlImUiut44pUcB/FzlJWMVcfpaABjw=="
     crossorigin="anonymous" referrerpolicy="no-referrer"></script>
@@ -44,14 +58,14 @@
 
     <div class="flex justify-between gap-1">
       <div>
-        <a href="#Unternehmen" class="font-medium text-red text-lg md:text-2xl l:text-3xl">UNTERNEHMEN</a>
+        <a href="#Unternehmen" class="font-medium text-red text-base md:text-2xl l:text-3xl">UNTERNEHMEN</a>
       </div>
       <div>
         <a href="#Rütihofstrasse"
-          class="text-center font-medium text-red text-lg md:text-2xl l:text-3xl">RÜTIHOFSTRASSE</a>
+          class="text-center font-medium text-red text-base md:text-2xl l:text-3xl">RÜTIHOFSTRASSE</a>
       </div>
       <div>
-        <a href="#Kontakt" class="text-right font-medium text-red text-lg md:text-2xl l:text-3xl">KONTAKT</a>
+        <a href="#Kontakt" class="text-right font-medium text-red text-base md:text-2xl l:text-3xl">KONTAKT</a>
       </div>
     </div>
   </nav>
@@ -72,7 +86,8 @@
             <picture>
               <source srcSet="/img/hero_1.avif" type="image/avif">
               <img width="1920" height="896" src="/img/hero_1.jpg"
-                class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+                class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                alt="Ein Mehrfamilienhaus mit Grünfläche und Menschen.">
             </picture>
           </div>
           <!-- Item 2 -->
@@ -81,7 +96,8 @@
             <picture>
               <source srcSet="/img/hero_2.avif" type="image/avif">
               <img width="1920" height="896" src="/img/hero_2.jpg"
-                class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+                class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                alt="Ein Mehrfamilienhaus mit Bäumen und Wiese.">
             </picture>
             <!-- <img src="/img/hero_2.jpg" class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
               alt="..."> -->
@@ -91,17 +107,20 @@
             <picture>
               <source srcSet="/img/hero_3.avif" type="image/avif">
               <img width="1920" height="896" src="/img/hero_3.jpg"
-                class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+                class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                alt="Eine Mehrfamilienhaus mit Menschen im Garten.">
             </picture>
             <!-- <img src="/img/hero_3.jpg" class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
               alt="..."> -->
           </div>
           <!-- Item 4 -->
-          <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform" data-carousel-item="">
+          <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform"
+            data-carousel-item="Ein Mann und eine Frau vor einem Mehrfamilienhaus im Grünen.">
             <picture>
               <source srcSet="/img/hero_4.avif" type="image/avif">
               <img width="1920" height="896" src="/img/hero_4.jpg"
-                class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+                class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                alt="Eine Gebäudefront mit eingelassenen Balkonen.">
             </picture>
             <!-- <img src="/img/hero_4.jpg" class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
               alt="..."> -->
@@ -135,16 +154,17 @@
       <div class="flex flex-wrap">
         <div class="md:w-1/3">
           <p class="font-sans md:text-xl pb-6">
-            Die Firma "Mähr Immobilien AG" wurde am 4. August 2022 in St.
-            Gallen gegründet und ist zu 100% in Familienbesitz. Sie wird von
+            Die Firma Mähr Immobilien AG mit Sitz in St.
+            Gallen ist zu 100% in Familienbesitz. Sie wird von
             Alma und Robert Mähr geleitet.
           </p>
         </div>
-        <div class="class flex grid-cols-2 gap-x-10 justify-between md:w-2/3">
-          <div class="md:text-xl flex flex-wrap justify-center">
-            <picture>
+        <div class="class grid grid-cols-2 gap-x-10 justify-between justify-center md:w-2/3">
+          <div class="md:text-xl justify-center">
+            <picture class="grid grid-cols-1 justify-items-center">
               <source srcSet="/img/Ro_klein.avif" type="image/avif">
-              <img width="1080" height="1080" src="/img/Ro_klein.jpg" alt="" class="rounded-lg md:w-1/2" />
+              <img width="1080" height="1080" src="/img/Ro_klein.jpg" alt="Eine Mann im weissen Hemd."
+                class="rounded-lg md:w-1/2" />
             </picture>
             <!-- <img src="/img/Ro_klein.jpg" alt="" class="rounded-lg md:w-1/2" /> -->
             <div class="pt-4 text-center">
@@ -162,10 +182,10 @@
               </ul>
             </div>
           </div>
-          <div class="md:text-xl flex flex-wrap justify-center">
-            <picture>
+          <div class="md:text-xl justify-center">
+            <picture class="grid grid-cols-1 justify-items-center">
               <source srcSet="/img/Alma_klein.avif" type="image/avif">
-              <img width="1080" height="1080" src="/img/Alma_klein.jpg" alt=""
+              <img width="1080" height="1080" src="/img/Alma_klein.jpg" alt="Eine Frau im schwaren Blazer."
                 class="object-cover rounded-lg md:w-1/2" />
             </picture>
             <!-- <img src="/img/Alma_klein.jpg" alt="" class="object-cover rounded-lg md:w-1/2" /> -->
@@ -220,9 +240,9 @@
             dank der guten Verkehrsanbindung an die kantonalen Strassen ist der
             Autobahnanschluss in St.Gallen in 10 Minuten erreichbar. Eine Kita und
             die Primarschule befinden sich in unmittelbarer Nähe und sind mit
-            einer Distanz von 70 m und 320m bequem zu Fuss</p>
+            einer Distanz von 70 m und 320m bequem zu Fuss erreichbar.</p>
           <button
-            class="bg-red hover:bg-gray text-white font-base p-4 rounded-full border-none shadow md:basis-1/2 md:text-xl w-40"><a
+            class="bg-red hover:bg-gray text-white font-base py-2.5 md:px-4 rounded-full border-none shadow md:basis-1/2 md:text-xl w-40"><a
               href="https://www.google.com/maps/place/R%C3%BCtihofstrasse+2,+9052+Niederteufen,+Switzerland/@47.3953181,9.3650901,17z/data=!3m1!4b1!4m5!3m4!1s0x479b1f93fdbd6ded:0x4eeeead6126a2c0a!8m2!3d47.3953181!4d9.3650901"
               target="_blank" class="text-white text-underline font-base p-">Karte</a>
           </button>
@@ -234,13 +254,13 @@
 
     <!-- Cards  -->
     <section class="relative z-1 overflow-hidden overscroll-contain px-2 md:px-8 md:pt-6 pb-6">
-      <div class="flex flex-wrap justify-evenly gap-2">
+      <div class=" grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 auto-cols-auto gap-2 justify-center">
         <!--  Card 1 - 2.5 Zimmer Wohnungen  -->
-        <div class="max-w-sm rounded overflow-hidden shadow-lg md:w-1/4">
+        <div class="max-w-fit rounded overflow-hidden shadow-lg ">
           <picture>
             <source srcSet="/img/2_5_OG_1.avif" type="image/avif">
-            <img width="1731" height="1080" class="w-full" src="/img/2:5_OG_1.jpg" alt="2.5 Zimmer Wohnung"
-              data-modal-toggle="modal-1">
+            <img width="1731" height="1080" class="w-full" src="/img/2:5_OG_1.jpg"
+              alt="Wohnraum mit Esszimmertisch, Sofa und Balkon." data-modal-toggle="modal-1">
           </picture>
           <!-- <img class="w-full" src="/img/2:5_OG_1.jpg" alt="2.5 Zimmer Wohnung" data-modal-toggle="modal-1"> -->
           <div class="px-6 py-4">
@@ -285,7 +305,8 @@
                       <picture>
                         <source srcSet="/img/2_5_OG_1.avif" type="image/avif">
                         <img width="1731" height="1080" src="/img/2:5_OG_1.jpg"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                          alt="Wohnraum mit Esszimmertisch, Sofa und Balkon.">
                       </picture>
                       <!-- <img src="/img/2:5_OG_1.jpg"
                         class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="..."> -->
@@ -297,7 +318,8 @@
                       <picture>
                         <source srcSet="/img/2_5_OG_2.avif" type="image/avif">
                         <img width="1731" height="1080" src="/img/2:5_OG_2.jpg"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                          alt="Offene Wohnküche mit Esszimmertisch und Sofa.">
                       </picture>
                       <!-- <img src="/img/2:5_OG_2.jpg"
                         class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="..."> -->
@@ -310,7 +332,8 @@
                       <picture>
                         <source srcSet="/img/2_5_UG_1.avif" type="image/avif">
                         <img width="1731" height="1080" src="/img/2:5_UG_1.jpg"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                          alt="Wohnraum mit Esszimmertisch, Sofa und Terasse.">
                       </picture>
                       <!-- <img src="/img/2:5_UG_1.jpg"
                         class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="..."> -->
@@ -321,7 +344,8 @@
                       <picture>
                         <source srcSet="/img/2_5_UG_2.avif" type="image/avif">
                         <img width="1731" height="1080" src="/img/2:5_UG_2.jpg"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                          alt="Offene Wohnküche mit Esszimmertisch und Sofa.">
                       </picture>
                       <!-- <img src="/img/2:5_UG_2.jpg"
                         class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="..."> -->
@@ -374,11 +398,11 @@
 
 
         <!-- Card 2- 3.5 Zimmer Wohnungen  -->
-        <div class="max-w-sm rounded overflow-hidden shadow-lg md:w-1/4">
+        <div class="max-w-fit rounded overflow-hidden shadow-lg ">
           <picture>
             <source srcSet="/img/3_5_OG_1.avif" type="image/avif">
-            <img width="1731" height="1080" src="/img/3:5_OG_1.jpg" class="w-full" alt="..."
-              data-modal-toggle="modal-2">
+            <img width="1731" height="1080" src="/img/3:5_OG_1.jpg" class="w-full"
+              alt="Offene Wohnküche mit Esszimmertisch und Sofa." data-modal-toggle="modal-2">
           </picture>
           <!-- <img class="w-full" src="/img/3:5_OG_1.jpg" alt="" data-modal-toggle="modal-2"> -->
           <div class="px-6 py-4">
@@ -424,7 +448,8 @@
                       <picture>
                         <source srcSet="/img/3_5_OG_1.avif" type="image/avif">
                         <img width="1731" height="1080" src="/img/3:5_OG_1.jpg"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                          alt="Offene Wohnküche mit Esszimmertisch und Sofa.">
                       </picture>
                       <!-- <img src="/img/3:5_OG_1.jpg"
                         class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="..."> -->
@@ -436,7 +461,8 @@
                       <picture>
                         <source srcSet="/img/3_5_OG_2.avif" type="image/avif">
                         <img width="1731" height="1080" src="/img/3:5_OG_2.jpg"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                          alt="Offenes Wohnküche mit Balkon.">
                       </picture>
                       <!-- <img src="/img/3:5_OG_2.jpg"
                         class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="..."> -->
@@ -484,10 +510,12 @@
         </div>
 
         <!-- Card 3 - 4.5 Zimmer Wohnungen  -->
-        <div class="max-w-sm rounded overflow-hidden shadow-lg md:w-1/4">
+        <div class="max-w-fit rounded overflow-hidden shadow-lg ">
           <picture>
             <source srcSet="/img/4_5_OG_1.avif" type="image/avif">
-            <img width="1731" height="1080" class="w-full" src="/img/4:5_OG_1.jpg" alt="" data-modal-toggle="modal-3">
+            <img width="1731" height="1080" class="w-full" src="/img/4:5_OG_1.jpg"
+              alt="Offener Wohnraum mit Küche, Ess- und Wohnzimmer mit Ausblick auf einen Balkon."
+              data-modal-toggle="modal-3">
           </picture>
           <!-- <img class="w-full" src="/img/4:5_OG_1.jpg" alt="" data-modal-toggle="modal-3"> -->
           <div class="px-6 py-4">
@@ -532,7 +560,8 @@
                       <picture>
                         <source srcSet="/img/4_5_OG_1.avif" type="image/avif">
                         <img width="1731" height="1080" src="/img/4:5_OG_1.jpg"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                          alt="Offener Wohnraum mit Küche, Ess- und Wohnzimmer mit Ausblick auf einen Balkon.">
                       </picture>
                       <!-- <img src="/img/4:5_OG_1.jpg"
                         class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="..."> -->
@@ -544,7 +573,8 @@
                       <picture>
                         <source srcSet="/img/4_5_OG_2.avif" type="image/avif">
                         <img width="1731" height="1080" src="/img/4:5_OG_2.jpg"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                          alt="Wohn- und Esszimmer mit Ausblick auf einen Balkon.">
                       </picture>
                       <!-- <img src="/img/4:5_OG_2.jpg"
                         class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="..."> -->
@@ -557,7 +587,8 @@
                       <picture>
                         <source srcSet="/img/4_5_UG_1.avif" type="image/avif">
                         <img width="1731" height="1080" src="/img/4:5_UG_1.jpg"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                          alt="Wohn- und Esszimmer mit Ausblick auf eine Terasse.">
                       </picture>
                       <!-- <img src="/img/4:5_UG_1.jpg"
                         class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="..."> -->
@@ -568,7 +599,8 @@
                       <picture>
                         <source srcSet="/img/4_5_UG_2.avif" type="image/avif">
                         <img width="1731" height="1080" src="/img/4:5_UG_2.jpg"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                          alt="Ein offener Wohnraum mit Küche und Wohnzimmer.">
                       </picture>
                       <!-- <img src="/img/4:5_UG_2.jpg"
                         class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="..."> -->
@@ -620,11 +652,11 @@
         </div>
 
         <!-- 5.5 Zimmer Wohnungen  -->
-        <div class="max-w-sm rounded overflow-hidden shadow-lg md:w-1/4">
+        <div class="max-w-fit rounded overflow-hidden shadow-lg ">
           <picture>
             <source srcSet="/img/5zi_1.avif" type="image/avif">
-            <img width="1731" height="1080" class="w-full" src="/img/5zi_1.jpg" alt="5.5 Zimmer Wohnung"
-              data-modal-toggle="modal-4">
+            <img width="1731" height="1080" class="w-full" src="/img/5zi_1.jpg"
+              alt="Ein offener Wohnraum mit Kochinsel, Esszimmertisch und Wohnzimmer." data-modal-toggle="modal-4">
           </picture>
           <!-- <img class="w-full" src="/img/5zi_1.jpg" alt="5.5 Zimmer Wohnung" data-modal-toggle="modal-4"> -->
           <div class="px-6 py-4">
@@ -667,7 +699,8 @@
                       <picture>
                         <source srcSet="/img/5zi_1.avif" type="image/avif">
                         <img width="1731" height="1080" src="/img/5zi_1.jpg"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                          alt="Ein offener Wohnraum mit Kochinsel, Esszimmertisch und Wohnzimmer.">
                       </picture>
                       <!-- <img src="/img/5zi_1.jpg"
                         class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="..."> -->
@@ -679,7 +712,8 @@
                       <picture>
                         <source srcSet="/img/5zi_2.avif" type="image/avif">
                         <img width="1731" height="1080" src="/img/5zi_2.jpg"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                          alt="Eine offener Wohnraum mit Sofa und grossem Balkon.">
                       </picture>
                       <!-- <img src="/img/5zi_2.jpg"
                         class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="..."> -->
@@ -692,7 +726,8 @@
                       <picture>
                         <source srcSet="/img/5zi_3.avif" type="image/avif">
                         <img width="1731" height="1080" src="/img/5zi_3.jpg"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                          alt="Eine offene Küche mit Esszimmertisch und Stühlen">
                       </picture>
                       <!-- <img src="/img/5zi_3.jpg"
                         class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="..."> -->
@@ -759,6 +794,7 @@
       <!-- Kontaktformular  -->
       <div class="flex flex-warp md:gap-4 pb-10 pt-4 w-full md:w-2/3">
         <form method="post" action="https://submit-form.com/WwhjfT6C"
+          data-botpoison-public-key="pk_e0fd4acd-bf60-4cf6-b2a2-fe3e33a811bd"
           class="flex grid-cols-2 flex-wrap px-2 md:px-8 gap-1 md:grid md:grid-cols-4  md:w-2/3" target="_blank">
           <!-- Vorname  -->
           <input id="vorname" name="vorname" placeholder="Vorname" required
