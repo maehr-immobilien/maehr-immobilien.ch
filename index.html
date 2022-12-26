@@ -17,10 +17,7 @@
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#6B2737">
   <script src="https://cdn.tailwindcss.com"></script>
-  <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css"
-    referrerpolicy="no-referrer" /> -->
   <script src="https://unpkg.com/@botpoison/browser" async></script>
-
   <script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/1.5.5/flowbite.js"
     integrity="sha512-lSxnJNKWGNnJI/N7MqwyK32+OToXiGK9KWm2ZTcZ3F1hMYmrYYbI1JvkZlImUiut44pUcB/FzlJWMVcfpaABjw=="
     crossorigin="anonymous" referrerpolicy="no-referrer"></script>
@@ -85,7 +82,7 @@
             data-carousel-item="active">
             <picture>
               <source srcSet="/img/hero_1.avif" type="image/avif">
-              <img width="1920" height="896" src="/img/hero_1.jpg"
+              <img width="1920" height="896" src="/img/hero_1.jpg" loading="eager"
                 class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
                 alt="Ein Mehrfamilienhaus mit Grünfläche und Menschen.">
             </picture>
@@ -157,7 +154,7 @@
           <div class="md:text-xl justify-center">
             <picture class="grid grid-cols-1 justify-items-center">
               <source srcSet="/img/Ro_klein.avif" type="image/avif">
-              <img width="1080" height="1080" src="/img/Ro_klein.jpg" alt="Eine Mann im weissen Hemd." loading="lazy"
+              <img width="1080" height="1080" src="/img/Ro_klein.jpg" alt="Eine Mann im weissen Hemd." loading="eager"
                 class="rounded-lg md:w-1/2" />
             </picture>
             <div class="pt-4 text-center">
@@ -179,7 +176,7 @@
             <picture class="grid grid-cols-1 justify-items-center">
               <source srcSet="/img/Alma_klein.avif" type="image/avif">
               <img width="1080" height="1080" src="/img/Alma_klein.jpg" alt="Eine Frau im schwaren Blazer."
-                loading="lazy" class="object-cover rounded-lg md:w-1/2" />
+                loading="eager" class="object-cover rounded-lg md:w-1/2" />
             </picture>
             <div class="pt-4 text-center">
               <ul>
