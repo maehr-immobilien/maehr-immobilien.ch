@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de-ch">
+<html lang="de-ch" class="scroll-smooth">
 
 <head>
   <meta charset="UTF-8" />
@@ -50,7 +50,7 @@
   <nav
     class="fixed sticky top-0 z-50 grid w-full grid-cols-1 gap-1 px-2 pt-2 md:grid-cols-1 md:px-8 md:pt-2  bg-white  h-28 items-center justify-between">
     <div class="container flex flex-wrap justify-between ">
-      <a href="{$page.url.pathname}#top" class="flex items-center">
+      <a href="#top" class="flex items-center" aria-label="Zurück zum Seitenanfang">
         <img src="/img/Logo_red.png" alt="Logo" class="h-16 md:h-20" />
       </a>
       <button data-collapse-toggle="navbar-default" type="button"
@@ -73,7 +73,7 @@
 
           </li>
           <li>
-            <a href="#Kontakt"
+            <a href="#Downloads"
               class=" text-center text-red text-base md:text-2xl l:text-3xl md:bg-transparent  md:p-0 dark:text-red"
               aria-current="page">DOWNLOADS</a>
 
@@ -166,7 +166,8 @@
     <!-- RÜTIHOFSTRASSE  -->
     <section class="overflow-hidden overscroll-contain px-2 md:px-8 md:pr-10 md:pt-6 pb-6 relative">
       <header>
-        <h1 id="Rütihofstrasse" class="font-sans font-medium text-2xl pb-6">RÜTIHOFSTRASSE - aktuell sind alle Wohnungen vermietet</h1>
+        <h1 id="Rütihofstrasse" class="scroll-mt-32 font-sans font-medium text-2xl pb-6">RÜTIHOFSTRASSE -
+          aktuell sind alle Wohnungen vermietet</h1>
       </header>
       <div class="flex flex-wrap lg:flex-nowrap gap-4">
         <span class=" pb-4">
@@ -193,11 +194,9 @@
             Autobahnanschluss in St.Gallen in 10 Minuten erreichbar. Eine Kita und
             die Primarschule befinden sich in unmittelbarer Nähe und sind mit
             einer Distanz von 70 m und 320m bequem zu Fuss erreichbar.</p>
-          <button
-            class="bg-red hover:bg-gray text-white font-base py-2.5 md:px-4 rounded-full border-none shadow md:basis-1/2 md:text-xl w-40"><a
-              href="https://www.google.com/maps/place/R%C3%BCtihofstrasse+2,+9052+Niederteufen,+Switzerland/@47.3953181,9.3650901,17z/data=!3m1!4b1!4m5!3m4!1s0x479b1f93fdbd6ded:0x4eeeead6126a2c0a!8m2!3d47.3953181!4d9.3650901"
-              target="_blank" class="text-white text-underline font-base p-">Karte</a>
-          </button>
+          <a href="https://www.google.com/maps/place/R%C3%BCtihofstrasse+2,+9052+Niederteufen,+Switzerland/@47.3953181,9.3650901,17z/data=!3m1!4b1!4m5!3m4!1s0x479b1f93fdbd6ded:0x4eeeead6126a2c0a!8m2!3d47.3953181!4d9.3650901"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex w-40 items-center justify-center rounded-full border-none bg-red py-2.5 font-base text-white shadow hover:bg-gray md:basis-1/2 md:px-4 md:text-xl">Karte</a>
 
 
 
@@ -251,7 +250,7 @@
               </div>
               <!-- Modal body -->
               <div class="p-6 space-y-6 h-2\.5">
-                <div id="indicators-carousel" class=" relative " data-carousel="static">
+                <div id="indicators-carousel-modal-1" class=" relative " data-carousel="static">
                   <!-- Carousel wrapper -->
                   <div class="relative h-56 overflow-hidden  rounded md:h-96 ">
                     <!-- Item 1 -->
@@ -434,7 +433,7 @@
               </div>
               <!-- Modal body -->
               <div class="p-6 space-y-6 h-2\.5">
-                <div id="indicators-carousel" class=" relative " data-carousel="static">
+                <div id="indicators-carousel-modal-6" class=" relative " data-carousel="static">
                   <!-- Carousel wrapper -->
                   <div class="relative h-56 overflow-hidden  rounded md:h-96 ">
                     <!-- Item 1 -->
@@ -569,7 +568,7 @@
               </div>
               <!-- Modal body -->
               <div class="p-6 space-y-6 h-2\.5">
-                <div id="indicators-carousel" class=" relative " data-carousel="static">
+                <div id="indicators-carousel-modal-2" class=" relative " data-carousel="static">
                   <!-- Carousel wrapper -->
                   <div class="relative h-56 overflow-hidden  rounded md:h-96 ">
                     <!-- Item 1 -->
@@ -704,7 +703,7 @@
               </div>
               <!-- Modal body -->
               <div class="p-6 space-y-6 h-2\.5">
-                <div id="indicators-carousel" class=" relative " data-carousel="static">
+                <div id="indicators-carousel-modal-3" class=" relative " data-carousel="static">
                   <!-- Carousel wrapper -->
                   <div class="relative h-56 overflow-hidden  rounded md:h-96 ">
                     <!-- Item 1 -->
@@ -878,7 +877,7 @@
               </div>
               <!-- Modal body -->
               <div class="p-6 space-y-6 h-2\.5">
-                <div id="indicators-carousel" class=" relative " data-carousel="static">
+                <div id="indicators-carousel-modal-5" class=" relative " data-carousel="static">
                   <!-- Carousel wrapper -->
                   <div class="relative h-56 overflow-hidden  rounded md:h-96 ">
                     <!-- Item 1 -->
@@ -1021,7 +1020,7 @@
               </div>
               <!-- Modal body -->
               <div class="p-6 space-y-6 h-2\.5">
-                <div id="indicators-carousel" class=" relative " data-carousel="static">
+                <div id="indicators-carousel-modal-4" class=" relative " data-carousel="static">
                   <!-- Carousel wrapper -->
                   <div class="relative h-56 overflow-hidden rounded md:h-96 ">
                     <!-- Item 1 -->
@@ -1125,12 +1124,12 @@
     <Section class="overflow-hidden text-black overscroll-contain md:pt-6  flex flex-wrap" id="teilnehmen">
       <div class="flex  flex-wrap w-full md:w-2/3  pt-10 px-2 md:px-8 md:pt-6 pb-6  md:grid grid-rows-3">
         <header class="h-min">
-          <h2 id="Kontakt" class="font-sans font-medium text-2xl pb-6">DOWNLOADS</h2>
+          <h2 id="Downloads" class="scroll-mt-32 font-sans font-medium text-2xl pb-6">DOWNLOADS</h2>
         </header>
         <!--Documents Lists-->
         <div class="flex flex-wrap md:grid grid-cols-3 gap-14 font-sans font-base md:text-xl justify-between">
 
-          <a href="/Baudokumentation/Dokumentation_Ruetihof_Niederteufen_210425.pdf" target="_blank"
+          <a href="/Baudokumentation/Dokumentation_Ruetihof_Niederteufen_210425.pdf" target="_blank" rel="noopener noreferrer"
             class=" flex items-center gap-4 transition duration-300 ease-in-out hover:scale-110">
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
               stroke="currentColor" class="w-6 h-6">
@@ -1149,7 +1148,7 @@
             </svg>
             Mietzinsen
           </a> -->
-          <a href="/Baudokumentation/Anmeldeformular_MIAG.pdf" target="_blank"
+          <a href="/Baudokumentation/Anmeldeformular_MIAG.pdf" target="_blank" rel="noopener noreferrer"
             class=" flex items-center gap-4 transition duration-300 ease-in-out hover:scale-110">
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
               stroke="currentColor" class="w-6 h-6">
@@ -1170,7 +1169,7 @@
       <div class="flex w-full  md:justify-start md:w-1/3 pt-10 px-2 md:px-8 md:pt-6 pb-6 ">
         <div class=" pt-2 ">
           <header>
-            <h2 id="Kontakt" class="font-sans font-medium text-2xl pb-6">VERMIETUNG & BERATUNG</h2>
+            <h2 id="Kontakt" class="scroll-mt-32 font-sans font-medium text-2xl pb-6">VERMIETUNG & BERATUNG</h2>
           </header>
           <p class="md:text-xl font-base md:text-left "><span class="font-medium">Mähr Immobilien AG</span> <br>
             Blumenaustrasse 22 <br>
@@ -1275,7 +1274,7 @@
     <!-- Unternehmen  -->
     <section class="overflow-hidden overscroll-contain pt-10 px-2 md:px-8 md:pt-6 pb-6">
       <header>
-        <h2 id="Unternehmen" class="font-sans font-medium text-2xl pb-6">UNTERNEHMEN</h2>
+        <h2 id="Unternehmen" class="scroll-mt-32 font-sans font-medium text-2xl pb-6">UNTERNEHMEN</h2>
       </header>
       <div class="flex flex-wrap">
         <div class="md:w-1/3">
@@ -1329,10 +1328,10 @@
               © Copyright 2023
             </p>
             <p class="text-sm text-gray-600">
-              <a href="https://mariobaronchelli.ch/" target="_blank">Foto: Mario Baronchelli</a>
+              <a href="https://mariobaronchelli.ch/" target="_blank" rel="noopener noreferrer">Foto: Mario Baronchelli</a>
             </p>
             <p class="text-sm text-gray-600">
-              <a href="/Baudokumentation/datenschutzerklärung-miag.pdf" target="_blank">Datenschutzerklärung</a>
+              <a href="/Baudokumentation/datenschutzerklärung-miag.pdf" target="_blank" rel="noopener noreferrer">Datenschutzerklärung</a>
             </p>
           </div>
 
