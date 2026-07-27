@@ -8,7 +8,7 @@
     content="Die Firma Mähr Immobilien AG verwaltet eigene Geschäftsliegenschaften und Wohnungen in der Ostschweiz.">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta property="og:title" content="Mähr Immobilien AG">
-  <meta property="og:type" content="Homepage">
+  <meta property="og:type" content="website">
   <meta property="og:url" content="https://maehr-immobilien.ch/">
   <meta property="og:image" content="https://maehr-immobilien.ch/img/hero_1.avif">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
@@ -17,10 +17,9 @@
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#6B2737">
   <script src="https://cdn.tailwindcss.com"></script>
-  <script src="https://unpkg.com/@botpoison/browser" async></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/1.5.5/flowbite.js"
     integrity="sha512-lSxnJNKWGNnJI/N7MqwyK32+OToXiGK9KWm2ZTcZ3F1hMYmrYYbI1JvkZlImUiut44pUcB/FzlJWMVcfpaABjw=="
-    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
   <script>
     tailwind.config = {
       theme: {
@@ -33,10 +32,6 @@
             green: "#596F62",
 
           },
-          fontFamily: {
-            sans: ["Epilogue", "sans-serif"],
-            serif: ["Merriweather", "serif"],
-          },
         },
       },
     };
@@ -48,7 +43,7 @@
 
   <!--Navigation with hamburger mobile-->
   <nav
-    class="fixed sticky top-0 z-50 grid w-full grid-cols-1 gap-1 px-2 pt-2 md:grid-cols-1 md:px-8 md:pt-2  bg-white  h-28 items-center justify-between">
+    class="sticky top-0 z-50 grid w-full grid-cols-1 gap-1 px-2 pt-2 md:grid-cols-1 md:px-8 md:pt-2  bg-white  h-28 items-center justify-between">
     <div class="container flex flex-wrap justify-between ">
       <a href="#top" class="flex items-center" aria-label="Zurück zum Seitenanfang">
         <img src="/img/Logo_red.png" alt="Logo" class="h-16 md:h-20" />
@@ -68,20 +63,17 @@
           class="flex flex-col justify-between gap-1   md:flex-row md:space-x-8  md:text-sm md:font-medium md:border-0 md:bg-white">
           <li>
             <a href="#Rütihofstrasse"
-              class=" text-center text-red text-base md:text-2xl l:text-3xl md:bg-transparent  md:p-0 dark:text-red"
-              aria-current="page">RÜTIHOFSTRASSE</a>
-
-          </li>
-          <li>
-            <a href="#Downloads"
-              class=" text-center text-red text-base md:text-2xl l:text-3xl md:bg-transparent  md:p-0 dark:text-red"
-              aria-current="page">DOWNLOADS</a>
+              class=" text-center text-red text-base md:text-2xl l:text-3xl md:bg-transparent  md:p-0 dark:text-red">RÜTIHOFSTRASSE</a>
 
           </li>
           <li>
             <a href="#Unternehmen"
-              class=" text-center text-red text-base md:text-2xl l:text-3xl md:bg-transparent  md:p-0 dark:text-red"
-              aria-current="page">UNTERNEHMEN</a>
+              class=" text-center text-red text-base md:text-2xl l:text-3xl md:bg-transparent  md:p-0 dark:text-red">UNTERNEHMEN</a>
+
+          </li>
+          <li>
+            <a href="#Kontakt"
+              class=" text-center text-red text-base md:text-2xl l:text-3xl md:bg-transparent  md:p-0 dark:text-red">KONTAKT</a>
 
           </li>
 
@@ -94,7 +86,7 @@
 
   <!-- MainContent  -->
 
-  <main class="overflow-y-scrol ">
+  <main>
 
     <section class="grid overflow-hidden overscroll-contain px-2 md:px-8 md:pr-8 md:pt-6 pb-6 " id="top">
       <!-- Hero Image  -->
@@ -106,7 +98,7 @@
           <!-- Item 1 -->
           <div class="duration-900 ease-in-out " data-carousel-item="inactive">
             <picture class="object-fill">
-              <source srcSet="/img/Main1.avif" type="image/avif">
+              <source srcset="/img/Main1.avif" type="image/avif">
               <img src="/img/Main_1.jpg" loading="eager"
                 class=" absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2 "
                 alt="Eine Gebäudefront mit eingelassenen Balkonen.">
@@ -116,7 +108,7 @@
           <div class="duration-900 ease-in-out absolute inset-0 transition-all transform translate-x-full"
             data-carousel-item="">
             <picture>
-              <source srcSet="/img/Main2.avif" type="image/avif">
+              <source srcset="/img/Main2.avif" type="image/avif">
               <img width="1920" height="896" src="/img/Main_2.jpg" loading="lazy"
                 class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
                 alt="Eine Nahaufnahme eines Treppenhauses">
@@ -125,17 +117,16 @@
           <!-- Item 3 -->
           <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform" data-carousel-item="">
             <picture>
-              <source srcSet="/img/Main3.avif" type="image/avif">
+              <source srcset="/img/Main3.avif" type="image/avif">
               <img width="1920" height="896" src="/img/Main3.avif" loading="lazy"
                 class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
                 alt="Eine Mehrfamilienhaus im Schnee.">
             </picture>
           </div>
           <!-- Item 4 -->
-          <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform"
-            data-carousel-item="Ein Mann und eine Frau vor einem Mehrfamilienhaus im Grünen.">
+          <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform" data-carousel-item="">
             <picture>
-              <source srcSet="/img/Main_4.avif" type="image/avif">
+              <source srcset="/img/Main_4.avif" type="image/avif">
               <img width="1920" height="896" src="/img/Main_4.jpg" loading="lazy"
                 class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
                 alt="Ein Mehrfamilienhaus.">
@@ -166,15 +157,17 @@
     <!-- RÜTIHOFSTRASSE  -->
     <section class="overflow-hidden overscroll-contain px-2 md:px-8 md:pr-10 md:pt-6 pb-6 relative">
       <header>
-        <h1 id="Rütihofstrasse" class="scroll-mt-32 font-sans font-medium text-2xl pb-6">RÜTIHOFSTRASSE -
-          aktuell sind alle Wohnungen vermietet</h1>
+        <h1 id="Rütihofstrasse" class="scroll-mt-32 font-sans font-medium text-2xl pb-6">RÜTIHOFSTRASSE 2,
+          NIEDERTEUFEN</h1>
       </header>
       <div class="flex flex-wrap lg:flex-nowrap gap-4">
-        <span class=" pb-4">
+        <div class="pb-4">
           <p class="font-sans md:text-xl pb-2">
-            Die moderne Liegenschaft mit neun stilvollen Mitwohnungen steht im steuergünstigen Niederteufen an der Rütifhofstrasse 2. Die attraktiven 2.5- bis
-            5.5-Zimmer-Wohnungen bieten Wohnflächen zwischen 77 m2 und 180 m2 und überzeugen durch einen gehobenen Ausbaustandard, durchdachte Grundrisse und ein elegantes Ambiente.
-
+            Die moderne Liegenschaft mit neun stilvollen Mietwohnungen steht im steuergünstigen Niederteufen an der
+            Rütihofstrasse 2. Die 2.5- bis 5.5-Zimmer-Wohnungen bieten Wohnflächen zwischen 77 m2 und 180 m2 und
+            überzeugen durch einen gehobenen Ausbaustandard, durchdachte Grundrisse und ein elegantes Ambiente.
+            Zurzeit sind alle Wohnungen vermietet. Für Fragen zu künftigen Vermietungen erreichen Sie uns über die
+            unten stehenden Kontaktangaben.
           </p>
           <ul class="list-outside list-disc text-base xl:text-xl px-4 pb-4">
             <li>moderne Grundrisse, helle Räume, hochwertige Materialien</li>
@@ -185,7 +178,7 @@
             <li>Grünfläche vor dem Haus</li>
 
           </ul>
-          <h3 class="font-medium md:text-xl pb-2">Lage und Verkehr</h3>
+          <h2 class="font-medium md:text-xl pb-2">Lage und Verkehr</h2>
           <p class="font-sans md:text-xl pb-4">Für eine hohe Lebensqualität sorgen die Nähe zum Alpstein und zum
             Bodensee als Naherholungsgebiete mit vielfältigen Möglichkeiten sowie
             die Nähe zur Stadt St.Gallen. Der öffentliche Verkehr ist mit einer
@@ -197,1079 +190,115 @@
           <a href="https://www.google.com/maps/place/R%C3%BCtihofstrasse+2,+9052+Niederteufen,+Switzerland/@47.3953181,9.3650901,17z/data=!3m1!4b1!4m5!3m4!1s0x479b1f93fdbd6ded:0x4eeeead6126a2c0a!8m2!3d47.3953181!4d9.3650901"
             target="_blank" rel="noopener noreferrer"
             class="inline-flex w-40 items-center justify-center rounded-full border-none bg-red py-2.5 font-base text-white shadow hover:bg-gray md:basis-1/2 md:px-4 md:text-xl">Karte</a>
-
-
-
+        </div>
       </div>
     </section>
 
 
-    <!-- Cards  -->
-    <section class="relative z-1 overflow-hidden overscroll-contain px-2 md:px-8 md:pt-6 pb-6">
-      <div class=" grid grid-cols-1 md:grid-cols-3 lg:grid-cols-3 auto-cols-auto gap-2 justify-center">
-
-
-
-        <!--  Card 1 - 2.5 Zimmer Wohnungen  - NEU -->
-        <div class="max-w-fit rounded overflow-hidden shadow-lg ">
-          <picture class="cursor-pointer">
-            <source srcSet="/img/1_2_5_1.avif" type="image/avif">
-            <img width="1731" height="1080" class="w-full" src="/img/1_2_5_1.jpg" loading="lazy"
-              alt="Wohnraum mit Küche und Blick auf den Gartensitzplatz." data-modal-toggle="modal-1">
-          </picture>
-          <div class="px-6 py-4">
-            <div class="font-bold text-xl mb-2">2.5 Zimmer Gartenwohnungen</div>
-            <p class="text-gray-700 text-base">
-              <li>Parterre 88.8 m2 - vermietet</li> 
-
-
-
-            </p>
+    <!-- Bildergalerie  -->
+    <section class="overflow-hidden overscroll-contain px-2 md:px-8 md:pt-6 pb-6">
+      <h2 class="sr-only">Bildergalerie</h2>
+      <div id="gallery-carousel" class="relative w-full" data-carousel="slide">
+        <!-- Carousel wrapper -->
+        <div class="relative h-56 overflow-hidden rounded-lg md:h-96">
+          <!-- Item 1 -->
+          <div class="hidden duration-700 ease-in-out" data-carousel-item="active">
+            <picture>
+              <source srcset="/img/1_2_5_1.avif" type="image/avif">
+              <img width="1731" height="1080" src="/img/1_2_5_1.jpg" loading="eager"
+                class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                alt="Wohnraum mit Küche und Blick auf den Gartensitzplatz.">
+            </picture>
+          </div>
+          <!-- Item 2 -->
+          <div class="hidden duration-700 ease-in-out" data-carousel-item>
+            <picture>
+              <source srcset="/img/2_5_1.avif" type="image/avif">
+              <img width="1731" height="1080" src="/img/2_5_1.jpg" loading="lazy"
+                class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                alt="Wohnraum mit Esszimmertisch, Sofa und Balkon.">
+            </picture>
+          </div>
+          <!-- Item 3 -->
+          <div class="hidden duration-700 ease-in-out" data-carousel-item>
+            <!-- Von diesem Bild existiert nur eine AVIF-Variante, daher kein JPG-Fallback. -->
+            <img width="1731" height="1080" src="/img/3_5_1.avif" loading="lazy"
+              class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+              alt="Offene Wohnküche mit Esszimmertisch und Sofa.">
+          </div>
+          <!-- Item 4 -->
+          <div class="hidden duration-700 ease-in-out" data-carousel-item>
+            <picture>
+              <source srcset="/img/1_4_5_1.avif" type="image/avif">
+              <img width="1731" height="1080" src="/img/1_4_5_1.jpg" loading="lazy"
+                class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                alt="Offener Wohnraum mit Küche, Ess- und Wohnzimmer mit Ausblick auf einen Balkon.">
+            </picture>
+          </div>
+          <!-- Item 5 -->
+          <div class="hidden duration-700 ease-in-out" data-carousel-item>
+            <picture>
+              <source srcset="/img/4_5_1.avif" type="image/avif">
+              <img width="1731" height="1080" src="/img/4_5_1.jpg" loading="lazy"
+                class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                alt="Offener Wohnraum mit Küche, Ess- und Wohnzimmer mit Ausblick auf einen Balkon.">
+            </picture>
+          </div>
+          <!-- Item 6 -->
+          <div class="hidden duration-700 ease-in-out" data-carousel-item>
+            <picture>
+              <source srcset="/img/5_5_1.avif" type="image/avif">
+              <img width="1731" height="1080" src="/img/5_5_1.jpg" loading="lazy"
+                class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                alt="Ein offener Wohnraum mit Kochinsel, Esszimmertisch und Wohnzimmer.">
+            </picture>
           </div>
         </div>
-
-        <!-- Card 1 Modal -->
-        <div id="modal-1" tabindex="-1"
-          class="fixed top-0 left-0 right-0 z-50 hidden w-full p-4 overflow-x-hidden overflow-y-auto md:inset-0 h-modal md:h-full ">
-          <div class="relative w-full h-full max-w-6xl md:h-auto">
-            <!-- Modal content -->
-            <div class="relative bg-white rounded-lg shadow dark:bg-gray-700">
-              <!-- Modal header -->
-              <div class="flex items-center justify-between p-5  rounded-t dark:border-gray-600">
-
-                <button type="button"
-                  class="text-red bg-transparent hover:bg-gray-200 hover:text-gray-900 rounded-lg text-sm p-1.5 ml-auto inline-flex items-center dark:hover:bg-gray-600 dark:hover:text-white"
-                  data-modal-toggle="modal-1">
-                  <svg aria-hidden="true" class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
-                    xmlns="http://www.w3.org/2000/svg">
-                    <path fill-rule="evenodd"
-                      d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z"
-                      clip-rule="evenodd"></path>
-                  </svg>
-                </button>
-              </div>
-              <!-- Modal body -->
-              <div class="p-6 space-y-6 h-2\.5">
-                <div id="indicators-carousel-modal-1" class=" relative " data-carousel="static">
-                  <!-- Carousel wrapper -->
-                  <div class="relative h-56 overflow-hidden  rounded md:h-96 ">
-                    <!-- Item 1 -->
-                    <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform"
-                      data-carousel-item="">
-                      <picture>
-                        <source srcSet="/img/1_2_5_1.avif" type="image/avif">
-                        <img width="1731" height="1080" src="/img/1_2_5_1.jpg" loading="lazy"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
-                          alt="Wohnraum mit Esszimmertisch, Sofa und Balkon.">
-                      </picture>
-                    </div>
-
-                    <!-- Item 2 -->
-                    <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform"
-                      data-carousel-item="">
-                      <picture>
-                        <source srcSet="/img/1_2_5_2.avif" type="image/avif">
-                        <img width="1731" height="1080" src="/img/1_2_5_2.jpg" loading="lazy"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
-                          alt="Offene Wohnküche mit Esszimmertisch und Sofa.">
-                      </picture>
-                    </div>
-
-
-                    <!-- Item 3 -->
-                    <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform"
-                      data-carousel-item="">
-                      <picture>
-                        <source srcSet="/img/1_2_5_3.avif" type="image/avif">
-                        <img width="1731" height="1080" src="/img/1_2_5_3.jpg" loading="lazy"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
-                          alt="Wohnraum mit Esszimmertisch, Sofa und Terasse.">
-                      </picture>
-                    </div>
-                    <!-- Item 4 -->
-                    <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform"
-                      data-carousel-item="">
-                      <picture>
-                        <source srcSet="/img/1_2_5_4.avif" type="image/avif">
-                        <img width="1731" height="1080" src="/img/1_2_5_4.jpg" loading="lazy"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
-                          alt="Offene Wohnküche mit Esszimmertisch und Sofa.">
-                      </picture>
-                    </div>
-                    <!-- Item 5 -->
-                    <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform"
-                      data-carousel-item="">
-                      <picture>
-                        <source srcSet="/img/1_2_5_5.avif" type="image/avif">
-                        <img width="1731" height="1080" src="/img/1_2_5_5.jpg" loading="lazy"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
-                          alt="Offene Wohnküche mit Esszimmertisch und Sofa.">
-                      </picture>
-                    </div>
-                    <!-- Item 6 -->
-                    <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform"
-                      data-carousel-item="">
-                      <picture>
-                        <source srcSet="/img/1_2_5_6.avif" type="image/avif">
-                        <img width="1731" height="1080" src="/img/1_2_5_6.jpg" loading="lazy"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
-                          alt="Offene Wohnküche mit Esszimmertisch und Sofa.">
-                      </picture>
-                    </div>
-                    <!-- Item 7 -->
-                    <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform"
-                      data-carousel-item="">
-                      <picture>
-                        <source srcSet="/img/1_2_5_7.avif" type="image/avif">
-                        <img width="1731" height="1080" src="/img/1_2_5_7.jpg" loading="lazy"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
-                          alt="Offene Wohnküche mit Esszimmertisch und Sofa.">
-                      </picture>
-                    </div>
-                    <!-- Item 8 -->
-                    <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform"
-                      data-carousel-item="">
-                      <picture>
-                        <source srcSet="/img/1_2_5_8.avif" type="image/avif">
-                        <img width="1731" height="1080" src="/img/1_2_5_8.jpg" loading="lazy"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
-                          alt="Offene Wohnküche mit Esszimmertisch und Sofa.">
-                      </picture>
-                    </div>
-                  </div>
-                  <!-- Slider indicators -->
-                  <div class="absolute z-30 flex space-x-3 -translate-x-1/2 bottom-5 left-1/2">
-                    <button type="button" class="w-3 h-3 rounded-full bg-white dark:bg-gray-800" aria-current="true"
-                      aria-label="Slide 1" data-carousel-slide-to="0"></button>
-                    <button type="button"
-                      class="w-3 h-3 rounded-full bg-white/50 dark:bg-gray-800/50 hover:bg-white dark:hover:bg-gray-800"
-                      aria-current="false" aria-label="Slide 2" data-carousel-slide-to="1"></button>
-                    <button type="button"
-                      class="w-3 h-3 rounded-full bg-white/50 dark:bg-gray-800/50 hover:bg-white dark:hover:bg-gray-800"
-                      aria-current="false" aria-label="Slide 3" data-carousel-slide-to="2"></button>
-                    <button type="button"
-                      class="w-3 h-3 rounded-full bg-white/50 dark:bg-gray-800/50 hover:bg-white dark:hover:bg-gray-800"
-                      aria-current="false" aria-label="Slide 4" data-carousel-slide-to="3"></button>
-                    <button type="button"
-                      class="w-3 h-3 rounded-full bg-white/50 dark:bg-gray-800/50 hover:bg-white dark:hover:bg-gray-800"
-                      aria-current="false" aria-label="Slide 5" data-carousel-slide-to="4"></button>
-                    <button type="button"
-                      class="w-3 h-3 rounded-full bg-white/50 dark:bg-gray-800/50 hover:bg-white dark:hover:bg-gray-800"
-                      aria-current="false" aria-label="Slide 6" data-carousel-slide-to="5"></button>
-                    <button type="button"
-                      class="w-3 h-3 rounded-full bg-white/50 dark:bg-gray-800/50 hover:bg-white dark:hover:bg-gray-800"
-                      aria-current="false" aria-label="Slide 7" data-carousel-slide-to="6"></button>
-                    <button type="button"
-                      class="w-3 h-3 rounded-full bg-white/50 dark:bg-gray-800/50 hover:bg-white dark:hover:bg-gray-800"
-                      aria-current="false" aria-label="Slide 8" data-carousel-slide-to="7"></button>
-                  </div>
-                  <!-- Slider controls -->
-                  <button type="button"
-                    class="absolute top-0 left-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none"
-                    data-carousel-prev="">
-                    <span
-                      class="inline-flex items-center justify-center w-8 h-8 rounded-full sm:w-10 sm:h-10 bg-gray/30 dark:bg-gray-800/30 group-hover:bg-gray/50 dark:group-hover:bg-gray-800/60 group-focus:ring-2 group-focus:ring-red dark:group-focus:ring-gray-800/70 group-focus:outline-none">
-                      <svg aria-hidden="true" class="w-5 h-5 text-red sm:w-6 sm:h-6 dark:text-gray-800" fill="none"
-                        stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7">
-                        </path>
-                      </svg>
-                    </span>
-                  </button>
-                  <button type="button"
-                    class="absolute top-0 right-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none"
-                    data-carousel-next="">
-                    <span
-                      class="inline-flex items-center justify-center w-8 h-8 rounded-full sm:w-10 sm:h-10 bg-gray/30 dark:bg-gray-800/30 group-hover:bg-gray/50 dark:group-hover:bg-gray-800/60 group-focus:ring-2 group-focus:ring-red dark:group-focus:ring-gray-800/70 group-focus:outline-none">
-                      <svg aria-hidden="true" class="w-5 h-5 text-red sm:w-6 sm:h-6 dark:text-gray-800" fill="none"
-                        stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
-                      </svg>
-                    </span>
-                  </button>
-                </div>
-              </div>
-
-            </div>
-          </div>
+        <!-- Slider indicators -->
+        <div class="absolute z-30 flex space-x-3 -translate-x-1/2 bottom-5 left-1/2">
+          <button type="button" class="w-3 h-3 rounded-full bg-white" aria-current="true" aria-label="Bild 1"
+            data-carousel-slide-to="0"></button>
+          <button type="button" class="w-3 h-3 rounded-full bg-white/50 hover:bg-white" aria-current="false"
+            aria-label="Bild 2" data-carousel-slide-to="1"></button>
+          <button type="button" class="w-3 h-3 rounded-full bg-white/50 hover:bg-white" aria-current="false"
+            aria-label="Bild 3" data-carousel-slide-to="2"></button>
+          <button type="button" class="w-3 h-3 rounded-full bg-white/50 hover:bg-white" aria-current="false"
+            aria-label="Bild 4" data-carousel-slide-to="3"></button>
+          <button type="button" class="w-3 h-3 rounded-full bg-white/50 hover:bg-white" aria-current="false"
+            aria-label="Bild 5" data-carousel-slide-to="4"></button>
+          <button type="button" class="w-3 h-3 rounded-full bg-white/50 hover:bg-white" aria-current="false"
+            aria-label="Bild 6" data-carousel-slide-to="5"></button>
         </div>
-
-        <!--  Card 1 - 2.5 Zimmer Wohnungen -->
-        <div class="max-w-fit rounded overflow-hidden shadow-lg ">
-          <picture class="cursor-pointer">
-            <source srcSet="/img/2_5_1.avif" type="image/avif">
-            <img width="1731" height="1080" class="w-full" src="/img/2_5_1.jpg" loading="lazy"
-              alt="Wohnraum mit Esszimmertisch, Sofa und Balkon." data-modal-toggle="modal-6">
-          </picture>
-          <div class="px-6 py-4">
-            <div class="font-bold text-xl mb-2">2.5 Zimmer Wohnungen</div>
-            <p class="text-gray-700 text-base">
-              <li>1. Obergeschoss 72.9 m2 - vermietet</li>
-              <li>2. Obergeschoss 72.9 m2 - vermietet</li>
-
-            </p>
-          </div>
-        </div>
-
-        <!-- Card 1 Modal -->
-        <div id="modal-6" tabindex="-1"
-          class="fixed top-0 left-0 right-0 z-50 hidden w-full p-4 overflow-x-hidden overflow-y-auto md:inset-0 h-modal md:h-full ">
-          <div class="relative w-full h-full max-w-6xl md:h-auto">
-            <!-- Modal content -->
-            <div class="relative bg-white rounded-lg shadow dark:bg-gray-700">
-              <!-- Modal header -->
-              <div class="flex items-center justify-between p-5  rounded-t dark:border-gray-600">
-
-                <button type="button"
-                  class="text-red bg-transparent hover:bg-gray-200 hover:text-gray-900 rounded-lg text-sm p-1.5 ml-auto inline-flex items-center dark:hover:bg-gray-600 dark:hover:text-white"
-                  data-modal-toggle="modal-6">
-                  <svg aria-hidden="true" class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
-                    xmlns="http://www.w3.org/2000/svg">
-                    <path fill-rule="evenodd"
-                      d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z"
-                      clip-rule="evenodd"></path>
-                  </svg>
-                </button>
-              </div>
-              <!-- Modal body -->
-              <div class="p-6 space-y-6 h-2\.5">
-                <div id="indicators-carousel-modal-6" class=" relative " data-carousel="static">
-                  <!-- Carousel wrapper -->
-                  <div class="relative h-56 overflow-hidden  rounded md:h-96 ">
-                    <!-- Item 1 -->
-                    <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform"
-                      data-carousel-item="">
-                      <picture>
-                        <source srcSet="/img/2_5_1.avif" type="image/avif">
-                        <img width="1731" height="1080" src="/img/2_5_1.jpg" loading="lazy"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
-                          alt="Wohnraum mit Esszimmertisch, Sofa und Balkon.">
-                      </picture>
-                    </div>
-
-                    <!-- Item 2 -->
-                    <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform"
-                      data-carousel-item="">
-                      <picture>
-                        <source srcSet="/img/2_5_2.avif" type="image/avif">
-                        <img width="1731" height="1080" src="/img/2_5_2.jpg" loading="lazy"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
-                          alt="Offene Wohnküche mit Esszimmertisch und Sofa.">
-                      </picture>
-                    </div>
-
-
-                    <!-- Item 3 -->
-                    <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform"
-                      data-carousel-item="">
-                      <picture>
-                        <source srcSet="/img/2_5_3.avif" type="image/avif">
-                        <img width="1731" height="1080" src="/img/2_5_3.jpg" loading="lazy"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
-                          alt="Wohnraum mit Esszimmertisch, Sofa und Terasse.">
-                      </picture>
-                    </div>
-                    <!-- Item 4 -->
-                    <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform"
-                      data-carousel-item="">
-                      <picture>
-                        <source srcSet="/img/2_5_4.avif" type="image/avif">
-                        <img width="1731" height="1080" src="/img/2_5_4.jpg" loading="lazy"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
-                          alt="Offene Wohnküche mit Esszimmertisch und Sofa.">
-                      </picture>
-                    </div>
-                  </div>
-                  <!-- Slider indicators -->
-                  <div class="absolute z-30 flex space-x-3 -translate-x-1/2 bottom-5 left-1/2">
-                    <button type="button" class="w-3 h-3 rounded-full bg-white dark:bg-gray-800" aria-current="true"
-                      aria-label="Slide 1" data-carousel-slide-to="0"></button>
-                    <button type="button"
-                      class="w-3 h-3 rounded-full bg-white/50 dark:bg-gray-800/50 hover:bg-white dark:hover:bg-gray-800"
-                      aria-current="false" aria-label="Slide 2" data-carousel-slide-to="1"></button>
-                    <button type="button"
-                      class="w-3 h-3 rounded-full bg-white/50 dark:bg-gray-800/50 hover:bg-white dark:hover:bg-gray-800"
-                      aria-current="false" aria-label="Slide 3" data-carousel-slide-to="2"></button>
-                    <button type="button"
-                      class="w-3 h-3 rounded-full bg-white/50 dark:bg-gray-800/50 hover:bg-white dark:hover:bg-gray-800"
-                      aria-current="false" aria-label="Slide 4" data-carousel-slide-to="3"></button>
-                  </div>
-                  <!-- Slider controls -->
-                  <button type="button"
-                    class="absolute top-0 left-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none"
-                    data-carousel-prev="">
-                    <span
-                      class="inline-flex items-center justify-center w-8 h-8 rounded-full sm:w-10 sm:h-10 bg-gray/30 dark:bg-gray-800/30 group-hover:bg-gray/50 dark:group-hover:bg-gray-800/60 group-focus:ring-2 group-focus:ring-red dark:group-focus:ring-gray-800/70 group-focus:outline-none">
-                      <svg aria-hidden="true" class="w-5 h-5 text-red sm:w-6 sm:h-6 dark:text-gray-800" fill="none"
-                        stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7">
-                        </path>
-                      </svg>
-                    </span>
-                  </button>
-                  <button type="button"
-                    class="absolute top-0 right-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none"
-                    data-carousel-next="">
-                    <span
-                      class="inline-flex items-center justify-center w-8 h-8 rounded-full sm:w-10 sm:h-10 bg-gray/30 dark:bg-gray-800/30 group-hover:bg-gray/50 dark:group-hover:bg-gray-800/60 group-focus:ring-2 group-focus:ring-red dark:group-focus:ring-gray-800/70 group-focus:outline-none">
-                      <svg aria-hidden="true" class="w-5 h-5 text-red sm:w-6 sm:h-6 dark:text-gray-800" fill="none"
-                        stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
-                      </svg>
-                    </span>
-                  </button>
-                </div>
-              </div>
-
-            </div>
-          </div>
-        </div>
-
-
-
-        <!-- Card 2- 3.5 Zimmer Wohnungen  -->
-        <div class="max-w-fit rounded overflow-hidden shadow-lg ">
-          <picture class="cursor-pointer">
-            <source srcSet="/img/3_5_1.avif" type="image/avif">
-            <img width="1731" height="1080" src="/img/3_5_1.jpg" class="w-full" loading="lazy"
-              alt="Offene Wohnküche mit Esszimmertisch und Sofa." data-modal-toggle="modal-2">
-          </picture>
-          <div class="px-6 py-4">
-            <div class="font-bold text-xl mb-2">3.5 Zimmer Wohnungen</div>
-            <p class="text-gray-700 text-base">
-              <li>1. Obergeschoss 98.3 m2 - vermietet</li>
-              <li>2. Obergeschoss 98.3 m2 - vermietet</li>
-
-
-            </p>
-          </div>
-        </div>
-
-        <!-- Card 2 Modal  -->
-
-        <div id="modal-2" tabindex="-1"
-          class="fixed top-0 left-0 right-0 z-50 hidden w-full p-4 overflow-x-hidden overflow-y-auto md:inset-0 h-modal md:h-full  ">
-          <div class="relative h-full w-full max-w-6xl md:h-full">
-            <!-- Modal content -->
-            <div class="relative bg-white rounded-lg shadow dark:bg-gray-700">
-              <!-- Modal header -->
-              <div class="flex items-center justify-between p-5  rounded-t dark:border-gray-600">
-
-                <button type="button"
-                  class="text-red bg-transparent hover:bg-gray-200 hover:text-gray-900 rounded-lg text-sm p-1.5 ml-auto inline-flex items-center dark:hover:bg-gray-600 dark:hover:text-white"
-                  data-modal-toggle="modal-2">
-                  <svg aria-hidden="true" class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
-                    xmlns="http://www.w3.org/2000/svg">
-                    <path fill-rule="evenodd"
-                      d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z"
-                      clip-rule="evenodd"></path>
-                  </svg>
-                </button>
-              </div>
-              <!-- Modal body -->
-              <div class="p-6 space-y-6 h-2\.5">
-                <div id="indicators-carousel-modal-2" class=" relative " data-carousel="static">
-                  <!-- Carousel wrapper -->
-                  <div class="relative h-56 overflow-hidden  rounded md:h-96 ">
-                    <!-- Item 1 -->
-                    <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform"
-                      data-carousel-item="">
-                      <picture>
-                        <source srcSet="/img/3_5_1.avif" type="image/avif">
-                        <img width="1731" height="1080" src="/img/3_5_1.jpg" loading="lazy"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
-                          alt="Offene Wohnküche mit Esszimmertisch und Sofa.">
-                      </picture>
-                    </div>
-
-                    <!-- Item 2 -->
-                    <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform"
-                      data-carousel-item="">
-                      <picture>
-                        <source srcSet="/img/3_5_2.avif" type="image/avif">
-                        <img width="1731" height="1080" src="/img/3_5_2.jpg" loading="lazy"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
-                          alt="Offenes Wohnküche mit Balkon.">
-                      </picture>
-                    </div>
-
-                    <!-- Item 3 -->
-                    <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform"
-                      data-carousel-item="">
-                      <picture>
-                        <source srcSet="/img/3_5_3.avif" type="image/avif">
-                        <img width="1731" height="1080" src="/img/3_5_3.jpg" loading="lazy"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
-                          alt="Wohnraum mit Esszimmertisch, Sofa und Terasse.">
-                      </picture>
-                    </div>
-                    <!-- Item 4 -->
-                    <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform"
-                      data-carousel-item="">
-                      <picture>
-                        <source srcSet="/img/3_5_4.avif" type="image/avif">
-                        <img width="1731" height="1080" src="/img/3_5_4.jpg" loading="lazy"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
-                          alt="Offene Wohnküche mit Esszimmertisch und Sofa.">
-                      </picture>
-                    </div>
-
-                  </div>
-                  <!-- Slider indicators -->
-                  <div class="absolute z-30 flex space-x-3 -translate-x-1/2 bottom-5 left-1/2">
-                    <button type="button" class="w-3 h-3 rounded-full bg-white dark:bg-gray-800" aria-current="true"
-                      aria-label="Slide 1" data-carousel-slide-to="0"></button>
-                    <button type="button"
-                      class="w-3 h-3 rounded-full bg-white/50 dark:bg-gray-800/50 hover:bg-white dark:hover:bg-gray-800"
-                      aria-current="false" aria-label="Slide 2" data-carousel-slide-to="1"></button>
-                    <button type="button"
-                      class="w-3 h-3 rounded-full bg-white/50 dark:bg-gray-800/50 hover:bg-white dark:hover:bg-gray-800"
-                      aria-current="false" aria-label="Slide 3" data-carousel-slide-to="2"></button>
-                    <button type="button"
-                      class="w-3 h-3 rounded-full bg-white/50 dark:bg-gray-800/50 hover:bg-white dark:hover:bg-gray-800"
-                      aria-current="false" aria-label="Slide 4" data-carousel-slide-to="3"></button>
-
-                  </div>
-                  <!-- Slider controls -->
-                  <button type="button"
-                    class="absolute top-0 left-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none"
-                    data-carousel-prev="">
-                    <span
-                      class="inline-flex items-center justify-center w-8 h-8 rounded-full sm:w-10 sm:h-10 bg-gray/30 dark:bg-gray-800/30 group-hover:bg-gray/50 dark:group-hover:bg-gray-800/60 group-focus:ring-2 group-focus:ring-red dark:group-focus:ring-gray-800/70 group-focus:outline-none">
-                      <svg aria-hidden="true" class="w-5 h-5 text-red sm:w-6 sm:h-6 dark:text-gray-800" fill="none"
-                        stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7">
-                        </path>
-                      </svg>
-                    </span>
-                  </button>
-                  <button type="button"
-                    class="absolute top-0 right-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none"
-                    data-carousel-next="">
-                    <span
-                      class="inline-flex items-center justify-center w-8 h-8 rounded-full sm:w-10 sm:h-10 bg-gray/30 dark:bg-gray-800/30 group-hover:bg-gray/50 dark:group-hover:bg-gray-800/60 group-focus:ring-2 group-focus:ring-red dark:group-focus:ring-gray-800/70 group-focus:outline-none">
-                      <svg aria-hidden="true" class="w-5 h-5 text-red sm:w-6 sm:h-6 dark:text-gray-800" fill="none"
-                        stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
-                      </svg>
-                    </span>
-                  </button>
-                </div>
-              </div>
-
-            </div>
-          </div>
-        </div>
-
-
-
-        <!-- Card 3 - 4.5 Zimmer Wohnungen  -->
-        <div class="max-w-fit rounded overflow-hidden shadow-lg ">
-          <picture class="cursor-pointer">
-            <source srcSet="/img/1_4_5_1.avif" type="image/avif">
-            <img width="1731" height="1080" class="w-full" src="/img/1_4_5_1.jpg" loading="lazy"
-              alt="Offener Wohnraum mit Küche, Ess- und Wohnzimmer mit Ausblick auf einen Balkon."
-              data-modal-toggle="modal-3">
-          </picture>
-          <div class="px-6 py-4">
-            <div class="font-bold text-xl mb-2">4.5 Zimmer Gartenwohnungen</div>
-            <p class="text-gray-700 text-base">
-              <li>Parterre 128.4 m2 - vermietet</li>
-
-
-            </p>
-          </div>
-        </div>
-
-        <!-- Card 3 Modal -->
-        <div id="modal-3" tabindex="-1"
-          class="fixed top-0 left-0 right-0 z-50 hidden w-full p-4 overflow-x-hidden overflow-y-auto md:inset-0 h-modal md:h-full ">
-          <div class="relative w-full h-full max-w-6xl md:h-auto">
-            <!-- Modal content -->
-            <div class="relative bg-white rounded-lg shadow dark:bg-gray-700">
-              <!-- Modal header -->
-              <div class="flex items-center justify-between p-5  rounded-t dark:border-gray-600">
-
-                <button type="button"
-                  class="text-red bg-transparent hover:bg-gray-200 hover:text-gray-900 rounded-lg text-sm p-1.5 ml-auto inline-flex items-center dark:hover:bg-gray-600 dark:hover:text-white"
-                  data-modal-toggle="modal-3">
-                  <svg aria-hidden="true" class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
-                    xmlns="http://www.w3.org/2000/svg">
-                    <path fill-rule="evenodd"
-                      d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z"
-                      clip-rule="evenodd"></path>
-                  </svg>
-                </button>
-              </div>
-              <!-- Modal body -->
-              <div class="p-6 space-y-6 h-2\.5">
-                <div id="indicators-carousel-modal-3" class=" relative " data-carousel="static">
-                  <!-- Carousel wrapper -->
-                  <div class="relative h-56 overflow-hidden  rounded md:h-96 ">
-                    <!-- Item 1 -->
-                    <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform"
-                      data-carousel-item="">
-                      <picture>
-                        <source srcSet="/img/1_4_5_1.avif" type="image/avif">
-                        <img width="1731" height="1080" src="/img/1_4_5_1.jpg" loading="lazy"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
-                          alt="Offener Wohnraum mit Küche, Ess- und Wohnzimmer mit Ausblick auf einen Balkon.">
-                      </picture>
-                    </div>
-
-                    <!-- Item 2 -->
-                    <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform"
-                      data-carousel-item="">
-                      <picture>
-                        <source srcSet="/img/1_4_5_2.avif" type="image/avif">
-                        <img width="1731" height="1080" src="/img/1_4_5_2.jpg" loading="lazy"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
-                          alt="Wohn- und Esszimmer mit Ausblick auf einen Balkon.">
-                      </picture>
-                    </div>
-
-
-                    <!-- Item 3 -->
-                    <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform"
-                      data-carousel-item="">
-                      <picture>
-                        <source srcSet="/img/1_4_5_3.avif" type="image/avif">
-                        <img width="1731" height="1080" src="/img/4_5_3.jpg" loading="lazy"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
-                          alt="Wohn- und Esszimmer mit Ausblick auf eine Terasse.">
-                      </picture>
-                    </div>
-                    <!-- Item 4 -->
-                    <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform"
-                      data-carousel-item="">
-                      <picture>
-                        <source srcSet="/img/1_4_5_4.avif" type="image/avif">
-                        <img width="1731" height="1080" src="/img/1_4_5_4.jpg" loading="lazy"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
-                          alt="Ein offener Wohnraum mit Küche und Wohnzimmer.">
-                      </picture>
-                    </div>
-                    <!-- Item 5 -->
-                    <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform"
-                      data-carousel-item="">
-                      <picture>
-                        <source srcSet="/img/1_4_5_5.avif" type="image/avif">
-                        <img width="1731" height="1080" src="/img/1_4_5_5.jpg" loading="lazy"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
-                          alt="Ein offener Wohnraum mit Küche und Wohnzimmer.">
-                      </picture>
-                    </div>
-                    <!-- Item 6 -->
-                    <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform"
-                      data-carousel-item="">
-                      <picture>
-                        <source srcSet="/img/1_4_5_6.avif" type="image/avif">
-                        <img width="1731" height="1080" src="/img/1_4_5_6.jpg" loading="lazy"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
-                          alt="Ein offener Wohnraum mit Küche und Wohnzimmer.">
-                      </picture>
-                    </div>
-                    <!-- Item 7 -->
-                    <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform"
-                      data-carousel-item="">
-                      <picture>
-                        <source srcSet="/img/1_4_5_7.avif" type="image/avif">
-                        <img width="1731" height="1080" src="/img/1_4_5_7.jpg" loading="lazy"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
-                          alt="Ein offener Wohnraum mit Küche und Wohnzimmer.">
-                      </picture>
-                    </div>
-                  </div>
-                  <!-- Slider indicators -->
-                  <div class="absolute z-30 flex space-x-3 -translate-x-1/2 bottom-5 left-1/2">
-                    <button type="button" class="w-3 h-3 rounded-full bg-white dark:bg-gray-800" aria-current="true"
-                      aria-label="Slide 1" data-carousel-slide-to="0"></button>
-                    <button type="button"
-                      class="w-3 h-3 rounded-full bg-white/50 dark:bg-gray-800/50 hover:bg-white dark:hover:bg-gray-800"
-                      aria-current="false" aria-label="Slide 2" data-carousel-slide-to="1"></button>
-                    <button type="button"
-                      class="w-3 h-3 rounded-full bg-white/50 dark:bg-gray-800/50 hover:bg-white dark:hover:bg-gray-800"
-                      aria-current="false" aria-label="Slide 3" data-carousel-slide-to="2"></button>
-                    <button type="button"
-                      class="w-3 h-3 rounded-full bg-white/50 dark:bg-gray-800/50 hover:bg-white dark:hover:bg-gray-800"
-                      aria-current="false" aria-label="Slide 4" data-carousel-slide-to="3"></button>
-                    <button type="button"
-                      class="w-3 h-3 rounded-full bg-white/50 dark:bg-gray-800/50 hover:bg-white dark:hover:bg-gray-800"
-                      aria-current="false" aria-label="Slide 5" data-carousel-slide-to="4"></button>
-                    <button type="button"
-                      class="w-3 h-3 rounded-full bg-white/50 dark:bg-gray-800/50 hover:bg-white dark:hover:bg-gray-800"
-                      aria-current="false" aria-label="Slide 6" data-carousel-slide-to="5"></button>
-                    <button type="button"
-                      class="w-3 h-3 rounded-full bg-white/50 dark:bg-gray-800/50 hover:bg-white dark:hover:bg-gray-800"
-                      aria-current="false" aria-label="Slide 7" data-carousel-slide-to="6"></button>
-                  </div>
-                  <!-- Slider controls -->
-                  <button type="button"
-                    class="absolute top-0 left-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none"
-                    data-carousel-prev="">
-                    <span
-                      class="inline-flex items-center justify-center w-8 h-8 rounded-full sm:w-10 sm:h-10 bg-gray/30 dark:bg-gray-800/30 group-hover:bg-gray/50 dark:group-hover:bg-gray-800/60 group-focus:ring-2 group-focus:ring-red dark:group-focus:ring-gray-800/70 group-focus:outline-none">
-                      <svg aria-hidden="true" class="w-5 h-5 text-red sm:w-6 sm:h-6 dark:text-gray-800" fill="none"
-                        stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7">
-                        </path>
-                      </svg>
-                    </span>
-                  </button>
-                  <button type="button"
-                    class="absolute top-0 right-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none"
-                    data-carousel-next="">
-                    <span
-                      class="inline-flex items-center justify-center w-8 h-8 rounded-full sm:w-10 sm:h-10 bg-gray/30 dark:bg-gray-800/30 group-hover:bg-gray/50 dark:group-hover:bg-gray-800/60 group-focus:ring-2 group-focus:ring-red dark:group-focus:ring-gray-800/70 group-focus:outline-none">
-                      <svg aria-hidden="true" class="w-5 h-5 text-red sm:w-6 sm:h-6 dark:text-gray-800" fill="none"
-                        stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
-                      </svg>
-                    </span>
-                  </button>
-                </div>
-              </div>
-
-            </div>
-          </div>
-        </div>
-
-
-        <!-- Card 3 - 4.5 Zimmer Wohnungen   -->
-        <div class="max-w-fit rounded overflow-hidden shadow-lg ">
-          <picture class="cursor-pointer">
-            <source srcSet="/img/4_5_1.avif" type="image/avif">
-            <img width="1731" height="1080" class="w-full" src="/img/4_5_1.jpg" loading="lazy"
-              alt="Offener Wohnraum mit Küche, Ess- und Wohnzimmer mit Ausblick auf einen Balkon."
-              data-modal-toggle="modal-5">
-          </picture>
-          <div class="px-6 py-4">
-            <div class="font-bold text-xl mb-2">4.5 Zimmer Wohnungen
-
-            </div>
-            <p class="text-gray-700 text-base">
-              <li>1. Obergeschoss 112.8 m2 - vermietet</li>
-              <li>2. Obergeschoss 112.8 m2 - vermietet</li>
-
-            </p>
-          </div>
-        </div>
-
-        <!-- Card 3 Modal -->
-        <div id="modal-5" tabindex="-1"
-          class="fixed top-0 left-0 right-0 z-50 hidden w-full p-4 overflow-x-hidden overflow-y-auto md:inset-0 h-modal md:h-full ">
-          <div class="relative w-full h-full max-w-6xl md:h-auto">
-            <!-- Modal content -->
-            <div class="relative bg-white rounded-lg shadow dark:bg-gray-700">
-              <!-- Modal header -->
-              <div class="flex items-center justify-between p-5  rounded-t dark:border-gray-600">
-
-                <button type="button"
-                  class="text-red bg-transparent hover:bg-gray-200 hover:text-gray-900 rounded-lg text-sm p-1.5 ml-auto inline-flex items-center dark:hover:bg-gray-600 dark:hover:text-white"
-                  data-modal-toggle="modal-5">
-                  <svg aria-hidden="true" class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
-                    xmlns="http://www.w3.org/2000/svg">
-                    <path fill-rule="evenodd"
-                      d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z"
-                      clip-rule="evenodd"></path>
-                  </svg>
-                </button>
-              </div>
-              <!-- Modal body -->
-              <div class="p-6 space-y-6 h-2\.5">
-                <div id="indicators-carousel-modal-5" class=" relative " data-carousel="static">
-                  <!-- Carousel wrapper -->
-                  <div class="relative h-56 overflow-hidden  rounded md:h-96 ">
-                    <!-- Item 1 -->
-                    <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform"
-                      data-carousel-item="">
-                      <picture>
-                        <source srcSet="/img/4_5_1.avif" type="image/avif">
-                        <img width="1731" height="1080" src="/img/4_5_1.jpg" loading="lazy"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
-                          alt="Offener Wohnraum mit Küche, Ess- und Wohnzimmer mit Ausblick auf einen Balkon.">
-                      </picture>
-                    </div>
-
-                    <!-- Item 2 -->
-                    <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform"
-                      data-carousel-item="">
-                      <picture>
-                        <source srcSet="/img/4_5_2.avif" type="image/avif">
-                        <img width="1731" height="1080" src="/img/4_5_2.jpg" loading="lazy"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
-                          alt="Wohn- und Esszimmer mit Ausblick auf einen Balkon.">
-                      </picture>
-                    </div>
-
-
-                    <!-- Item 3 -->
-                    <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform"
-                      data-carousel-item="">
-                      <picture>
-                        <source srcSet="/img/4_5_3.avif" type="image/avif">
-                        <img width="1731" height="1080" src="/img/4_5_3.jpg" loading="lazy"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
-                          alt="Wohn- und Esszimmer mit Ausblick auf eine Terasse.">
-                      </picture>
-                    </div>
-                    <!-- Item 4 -->
-                    <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform"
-                      data-carousel-item="">
-                      <picture>
-                        <source srcSet="/img/4_5_4.avif" type="image/avif">
-                        <img width="1731" height="1080" src="/img/4_5_4.jpg" loading="lazy"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
-                          alt="Ein offener Wohnraum mit Küche und Wohnzimmer.">
-                      </picture>
-                    </div>
-                    <!-- Item 5 -->
-                    <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform"
-                      data-carousel-item="">
-                      <picture>
-                        <source srcSet="/img/4_5_5.avif" type="image/avif">
-                        <img width="1731" height="1080" src="/img/4_5_5.jpg" loading="lazy"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
-                          alt="Ein offener Wohnraum mit Küche und Wohnzimmer.">
-                      </picture>
-                    </div>
-                  </div>
-                  <!-- Slider indicators -->
-                  <div class="absolute z-30 flex space-x-3 -translate-x-1/2 bottom-5 left-1/2">
-                    <button type="button" class="w-3 h-3 rounded-full bg-white dark:bg-gray-800" aria-current="true"
-                      aria-label="Slide 1" data-carousel-slide-to="0"></button>
-                    <button type="button"
-                      class="w-3 h-3 rounded-full bg-white/50 dark:bg-gray-800/50 hover:bg-white dark:hover:bg-gray-800"
-                      aria-current="false" aria-label="Slide 2" data-carousel-slide-to="1"></button>
-                    <button type="button"
-                      class="w-3 h-3 rounded-full bg-white/50 dark:bg-gray-800/50 hover:bg-white dark:hover:bg-gray-800"
-                      aria-current="false" aria-label="Slide 3" data-carousel-slide-to="2"></button>
-                    <button type="button"
-                      class="w-3 h-3 rounded-full bg-white/50 dark:bg-gray-800/50 hover:bg-white dark:hover:bg-gray-800"
-                      aria-current="false" aria-label="Slide 4" data-carousel-slide-to="3"></button>
-                    <button type="button"
-                      class="w-3 h-3 rounded-full bg-white/50 dark:bg-gray-800/50 hover:bg-white dark:hover:bg-gray-800"
-                      aria-current="false" aria-label="Slide 5" data-carousel-slide-to="4"></button>
-                  </div>
-                  <!-- Slider controls -->
-                  <button type="button"
-                    class="absolute top-0 left-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none"
-                    data-carousel-prev="">
-                    <span
-                      class="inline-flex items-center justify-center w-8 h-8 rounded-full sm:w-10 sm:h-10 bg-gray/30 dark:bg-gray-800/30 group-hover:bg-gray/50 dark:group-hover:bg-gray-800/60 group-focus:ring-2 group-focus:ring-red dark:group-focus:ring-gray-800/70 group-focus:outline-none">
-                      <svg aria-hidden="true" class="w-5 h-5 text-red sm:w-6 sm:h-6 dark:text-gray-800" fill="none"
-                        stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7">
-                        </path>
-                      </svg>
-                    </span>
-                  </button>
-                  <button type="button"
-                    class="absolute top-0 right-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none"
-                    data-carousel-next="">
-                    <span
-                      class="inline-flex items-center justify-center w-8 h-8 rounded-full sm:w-10 sm:h-10 bg-gray/30 dark:bg-gray-800/30 group-hover:bg-gray/50 dark:group-hover:bg-gray-800/60 group-focus:ring-2 group-focus:ring-red dark:group-focus:ring-gray-800/70 group-focus:outline-none">
-                      <svg aria-hidden="true" class="w-5 h-5 text-red sm:w-6 sm:h-6 dark:text-gray-800" fill="none"
-                        stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
-                      </svg>
-                    </span>
-                  </button>
-                </div>
-              </div>
-
-            </div>
-          </div>
-        </div>
-
-
-        <!-- 5.5 Zimmer Wohnungen  -->
-        <div class="max-w-fit rounded overflow-hidden shadow-lg">
-          <picture class="cursor-pointer">
-            <source srcSet="/img/5_5_1.avif" type="image/avif">
-            <img width="1731" height="1080" class="" src="/img/5_5_1.jpg" loading="lazy"
-              alt="Ein offener Wohnraum mit Kochinsel, Esszimmertisch und Wohnzimmer." data-modal-toggle="modal-4">
-          </picture>
-          <div class="px-6 py-4">
-            <div class="font-bold text-xl mb-2">5.5 Zimmer Wohnung</div>
-            <p class="text-gray-700 text-base">
-              <li>Dachwohnung 183.2 m2 - vermietet</li>
-
-            </p>
-          </div>
-        </div>
-
-        <!-- Card 4 Modal -->
-        <div id="modal-4" tabindex="-1"
-          class="fixed top-0 left-0 right-0 z-50 hidden w-full p-4 overflow-x-hidden overflow-y-auto md:inset-0 h-modal md:h-full ">
-          <div class="relative w-full h-full max-w-6xl md:h-auto">
-            <!-- Modal content -->
-            <div class="relative bg-white rounded-lg shadow dark:bg-gray-700">
-              <!-- Modal header -->
-              <div class="flex items-center justify-between p-5  rounded-t dark:border-gray-600">
-                <button type="button"
-                  class="text-red bg-transparent hover:bg-gray-200 hover:text-gray-900 rounded-lg text-sm p-1.5 ml-auto inline-flex items-center dark:hover:bg-gray-600 dark:hover:text-white"
-                  data-modal-toggle="modal-4">
-                  <svg aria-hidden="true" class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
-                    xmlns="http://www.w3.org/2000/svg">
-                    <path fill-rule="evenodd"
-                      d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z"
-                      clip-rule="evenodd"></path>
-                  </svg>
-                </button>
-              </div>
-              <!-- Modal body -->
-              <div class="p-6 space-y-6 h-2\.5">
-                <div id="indicators-carousel-modal-4" class=" relative " data-carousel="static">
-                  <!-- Carousel wrapper -->
-                  <div class="relative h-56 overflow-hidden rounded md:h-96 ">
-                    <!-- Item 1 -->
-                    <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform"
-                      data-carousel-item="">
-                      <picture>
-                        <source srcSet="/img/5_5_1.avif" type="image/avif">
-                        <img width="1731" height="1080" src="/img/5_5_1.jpg" loading="lazy"
-                          class="absolute block w-full  -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
-                          alt="Ein offener Wohnraum mit Kochinsel, Esszimmertisch und Wohnzimmer.">
-                      </picture>
-                    </div>
-
-                    <!-- Item 2 -->
-                    <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform"
-                      data-carousel-item="">
-                      <picture>
-                        <source srcSet="/img/5_5_2.avif" type="image/avif">
-                        <img width="1731" height="1080" src="/img/5_5_2.jpg" loading="lazy"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
-                          alt="Eine offener Wohnraum mit Sofa und grossem Balkon.">
-                      </picture>
-                    </div>
-
-
-                    <!-- Item 3 -->
-                    <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform"
-                      data-carousel-item="">
-                      <picture>
-                        <source srcSet="/img/5_5_3.avif" type="image/avif">
-                        <img width="1731" height="1080" src="/img/5_5_3.jpg" loading="lazy"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
-                          alt="Eine offene Küche mit Esszimmertisch und Stühlen">
-                      </picture>
-                    </div>
-                    <!-- Item 4 -->
-                    <div class="hidden duration-900 ease-in-out absolute inset-0 transition-all transform"
-                      data-carousel-item="">
-                      <picture>
-                        <source srcSet="/img/5_5_4.avif" type="image/avif">
-                        <img width="1731" height="1080" src="/img/5_5_4.jpg" loading="lazy"
-                          class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
-                          alt="Ein offener Wohnraum mit Küche und Wohnzimmer.">
-                      </picture>
-                    </div>
-
-                    <!-- Slider indicators -->
-                    <div class="absolute z-30 flex space-x-3 -translate-x-1/2 bottom-5 left-1/2">
-                      <button type="button" class="w-3 h-3 rounded-full bg-white dark:bg-gray-800" aria-current="true"
-                        aria-label="Slide 1" data-carousel-slide-to="0"></button>
-                      <button type="button"
-                        class="w-3 h-3 rounded-full bg-white/50 dark:bg-gray-800/50 hover:bg-white dark:hover:bg-gray-800"
-                        aria-current="false" aria-label="Slide 2" data-carousel-slide-to="1"></button>
-                      <button type="button"
-                        class="w-3 h-3 rounded-full bg-white/50 dark:bg-gray-800/50 hover:bg-white dark:hover:bg-gray-800"
-                        aria-current="false" aria-label="Slide 3" data-carousel-slide-to="2"></button>
-                      <button type="button"
-                        class="w-3 h-3 rounded-full bg-white/50 dark:bg-gray-800/50 hover:bg-white dark:hover:bg-gray-800"
-                        aria-current="false" aria-label="Slide 3" data-carousel-slide-to="2"></button>
-
-                    </div>
-                    <!-- Slider controls -->
-                    <button type="button"
-                      class="absolute top-0 left-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none"
-                      data-carousel-prev="">
-                      <span
-                        class="inline-flex items-center justify-center w-8 h-8 rounded-full sm:w-10 sm:h-10 bg-gray/30 dark:bg-gray-800/30 group-hover:bg-gray/50 dark:group-hover:bg-gray-800/60 group-focus:ring-2 group-focus:ring-red dark:group-focus:ring-gray-800/70 group-focus:outline-none">
-                        <svg aria-hidden="true" class="w-5 h-5 text-red sm:w-6 sm:h-6 dark:text-gray-800" fill="none"
-                          stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7">
-                          </path>
-                        </svg>
-                      </span>
-                    </button>
-                    <button type="button"
-                      class="absolute top-0 right-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none"
-                      data-carousel-next="">
-                      <span
-                        class="inline-flex items-center justify-center w-8 h-8 rounded-full sm:w-10 sm:h-10 bg-gray/30 dark:bg-gray-800/30 group-hover:bg-gray/50 dark:group-hover:bg-gray-800/60 group-focus:ring-2 group-focus:ring-red dark:group-focus:ring-gray-800/70 group-focus:outline-none">
-                        <svg aria-hidden="true" class="w-5 h-5 text-red sm:w-6 sm:h-6 dark:text-gray-800" fill="none"
-                          stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
-                        </svg>
-                      </span>
-                    </button>
-                  </div>
-                </div>
-
-              </div>
-            </div>
-          </div>
-
-
-
-
-
-        </div>
+        <!-- Slider controls -->
+        <button type="button"
+          class="absolute top-0 left-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none"
+          data-carousel-prev>
+          <span
+            class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/50 group-hover:bg-white/75 group-focus:ring-4 group-focus:ring-white">
+            <svg class="w-5 h-5 text-red" aria-hidden="true" fill="none" viewBox="0 0 6 10"
+              xmlns="http://www.w3.org/2000/svg">
+              <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M5 1 1 5l4 4" />
+            </svg>
+            <span class="sr-only">Vorheriges Bild</span>
+          </span>
+        </button>
+        <button type="button"
+          class="absolute top-0 right-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none"
+          data-carousel-next>
+          <span
+            class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/50 group-hover:bg-white/75 group-focus:ring-4 group-focus:ring-white">
+            <svg class="w-5 h-5 text-red" aria-hidden="true" fill="none" viewBox="0 0 6 10"
+              xmlns="http://www.w3.org/2000/svg">
+              <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="m1 9 4-4-4-4" />
+            </svg>
+            <span class="sr-only">Nächstes Bild</span>
+          </span>
+        </button>
+      </div>
     </section>
 
-    <!--Downloads-->
-    <Section class="overflow-hidden text-black overscroll-contain md:pt-6  flex flex-wrap" id="teilnehmen">
-      <div class="flex  flex-wrap w-full md:w-2/3  pt-10 px-2 md:px-8 md:pt-6 pb-6  md:grid grid-rows-3">
-        <header class="h-min">
-          <h2 id="Downloads" class="scroll-mt-32 font-sans font-medium text-2xl pb-6">DOWNLOADS</h2>
-        </header>
-        <!--Documents Lists-->
-        <div class="flex flex-wrap md:grid grid-cols-3 gap-14 font-sans font-base md:text-xl justify-between">
-
-          <a href="/Baudokumentation/Dokumentation_Ruetihof_Niederteufen_210425.pdf" target="_blank" rel="noopener noreferrer"
-            class=" flex items-center gap-4 transition duration-300 ease-in-out hover:scale-110">
-            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
-              stroke="currentColor" class="w-6 h-6">
-              <path stroke-linecap="round" stroke-linejoin="round"
-                d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3" />
-            </svg>
-
-            Baudokumentation
-          </a>
-          <!-- <a href="/Baudokumentation/Mietzinsen_240216.pdf" target="_blank"
-            class="  flex items-center gap-4 transition duration-300 ease-in-out hover:scale-110 ">
-            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
-              stroke="currentColor" class="w-6 h-6">
-              <path stroke-linecap="round" stroke-linejoin="round"
-                d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3" />
-            </svg>
-            Mietzinsen
-          </a> -->
-          <a href="/Baudokumentation/Anmeldeformular_MIAG.pdf" target="_blank" rel="noopener noreferrer"
-            class=" flex items-center gap-4 transition duration-300 ease-in-out hover:scale-110">
-            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
-              stroke="currentColor" class="w-6 h-6">
-              <path stroke-linecap="round" stroke-linejoin="round"
-                d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3" />
-            </svg>
-            Anmeldeformular
-          </a>
-
-        </div>
-      </div>
-
-    </Section>
-
-
-    <section class="overflow-hidden text-black overscroll-contain md:pt-6 pb-6 flex flex-wrap" id="">
-      <!--Kontakt-->
-      <div class="flex w-full  md:justify-start md:w-1/3 pt-10 px-2 md:px-8 md:pt-6 pb-6 ">
-        <div class=" pt-2 ">
-          <header>
-            <h2 id="Kontakt" class="scroll-mt-32 font-sans font-medium text-2xl pb-6">VERMIETUNG & BERATUNG</h2>
-          </header>
-          <p class="md:text-xl font-base md:text-left "><span class="font-medium">Mähr Immobilien AG</span> <br>
-            Blumenaustrasse 22 <br>
-            9000 St. Gallen <br>
-            078 825 34 70 <br>
-            <a href="mailto:verwaltung@maehr-immobilien.ch" class="hover:italic">verwaltung@maehr-immobilien.ch</a>
-          </p>
-        </div>
-      </div>
-
-
-
-    </section>
-
-
-
-
-
-    <!-- <section class="overflow-hidden text-black overscroll-contain pt-10 md:pt-6 pb-6" id="teilnehmen">
-      <div class="px-2 md:px-8">
-        <header class="overflow-hidden md:block">
-          <h2 id="Kontakt" class="font-sans font-medium text-2xl pb-6">KONTAKT</h2>
-        </header>
-        <p class="font-sans md:text-xl pb-6">
-          Bitte senden Sie mir die Projektdokumentation per E-Mail zu:
-        </p>
-      </div>
-      <div class="flex flex-wrap">
-        <div class="flex w-full md:w-2/3 ">
-          <form method="post" action="https://submit-form.com/WwhjfT6C"
-            data-botpoison-public-key="pk_e0fd4acd-bf60-4cf6-b2a2-fe3e33a811bd"
-            class="flex flex-wrap grid-cols-2  px-2 md:px-8 gap-1 md:grid md:grid-cols-4 w-full" target="_blank">
-            <!-- Vorname  -->
-    <!-- <input id="vorname" name="vorname" placeholder="Vorname" required
-              class="form-input col-span-2 p-2 w-full border-2 border-red rounded-lg font-sans placeholder:text-red md:text-xl focus:bg-red focus:text-white focus:outline-none" /> -->
-    <!-- Nachmname  -->
-    <!-- <input id="nachname" name="nachname" placeholder="Nachname" required
-              class="form-input col-span-2 p-2 border-2 w-full border-red rounded-lg font-sans placeholder:text-red md:text-xl focus:bg-red focus:text-white focus:outline-none" /> -->
-    <!-- Adresse  -->
-    <!-- <input type="adresse" id="adresse" name="Strasse Nr." placeholder="Strasse Nr." required
-              class="form-input col-span-4 p-2 w-full p-2 border-2 border-red rounded-lg font-sans placeholder:text-red md:text-xl focus:bg-red focus:text-white focus:outline-none" /> -->
-    <!-- PLZ -->
-    <!-- <input type="plz" id="plz" name="plz" placeholder="Postleitzahl" required
-              class="form-input col-span-2 p-2 w-full p-2 border-2 border-red rounded-lg font-sans placeholder:text-red md:text-xl focus:bg-red focus:text-white focus:outline-none" /> -->
-    <!-- Ort  -->
-    <!-- <input type="ort" id="ort" name="ort" placeholder="Ort" required
-              class="form-input col-span-2 p-2 w-full p-2 border-2 border-red rounded-lg font-sans placeholder:text-red md:text-xl focus:bg-red focus:text-white focus:outline-none" /> -->
-
-    <!-- Telefonnummer  -->
-    <!-- <input type="telefon" id="telefon" name="telefon" placeholder="Telefon" required
-              class="form-input col-span-2 w-full p-2 border-2 border-red rounded-lg font-sans placeholder:text-red md:text-xl focus:bg-red focus:text-white focus:outline-none" /> -->
-
-    <!-- Email  BLAUER RAHMEN -->
-    <!-- <input type="email" id="email" name="email" placeholder="Email" required
-              class="form-input col-span-2 w-full p-2 border-2 border-red rounded-lg font-sans placeholder:text-red md:text-xl focus:bg-red focus:text-white focus:outline-none" /> -->
-
-    <!-- Wohnsituation  -->
-    <!-- <select id="wohnsituation" name="Wohnsituation" required
-              class="form-input col-span-4 p-2 w-full border-2 border-red rounded-lg font-sans md:text-xl text-red focus:bg-red focus:text-white focus:outline-red">
-              <option selected>Wunschobjekt</option>
-              <option value="Single">2.5 Zimmer</option>
-              <option value="Paar">3.5 Zimmer</option>
-              <option value="Mehrere">4.5 Zimmer</option>
-              <option value="Familie">5.5 Zimmer</option>
-            </select> -->
-
-    <!-- Bemerkungen  BLAUER RAHMEN-->
-    <!-- <textarea type="bemerkung" id="bemerkung" name="bemerkung" placeholder="Bemerkungen"
-              class="form-input col-span-4 h-40 p-2 w-full border-2 border-red rounded-lg font-sans placeholder:text-red md:text-xl focus:bg-red focus:text-white focus:outline-none"></textarea> -->
-
-    <!-- Aufmerksam   -->
-    <!-- <select id="aufmerksam" required name="Aufmreksam"
-              class="form-input col-span-4 p-2 w-full border-2 border-red rounded-lg font-sans md:text-xl text-red focus:bg-red focus:text-white focus:outline-none outline-none">
-              <option selected>Wie wurden Sie auf die Rütihofstrasse 2 aufmerksam?</option>
-              <option value="Bautafel">Bautafel</option>
-              <option value="Homepage">Homepage Mähr Immobilien AG</option>
-              <option value="Bekannte">Information von Bekannten</option>
-            </select> -->
-
-    <!-- Senden  -->
-    <!-- <button type="submit"
-              class="form-input col-span-1 p-2 shadow rounded-full border-none text-white bg-red font-sans md:basis-1/2 md:text-xl">
-              Senden
-            </button>
-          </form>
-        </div>
-        <div class="flex flex-wrap w-full md:w-1/3  justify-center pt-4 md:pt-0">
-          <p class="md:text-xl font-base text-center md:text-left "><span class="font-medium">Beratung und
-              Vermietung</span> <br>
-            Doris Hörler <br>
-            Immobilien-Dienstleistungen<br>
-            Rorschacherstr. 32 <br>
-            CH-9000 St. Gallen <br>
-            (+41) 079 944 59 96 <br>
-            kontakt@dorishoerler.ch <br>
-            www.dorishoerler.ch</p>
-
-        </div>
-      </div>
-    </section> -->
 
     <!-- Unternehmen  -->
     <section class="overflow-hidden overscroll-contain pt-10 px-2 md:px-8 md:pt-6 pb-6">
@@ -1284,73 +313,99 @@
             Alma und Robert Mähr geleitet.
           </p>
         </div>
-        <div class="class grid grid-cols-2 gap-x-10 justify-between justify-center md:w-2/3">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-x-10 gap-y-8 justify-center md:w-2/3">
           <div class="md:text-xl justify-center">
             <picture class="grid grid-cols-1 justify-items-center">
-              <source srcSet="/img/Ro_klein.avif" type="image/avif">
+              <source srcset="/img/Ro_klein.avif" type="image/avif">
               <img width="1080" height="1080" src="/img/Ro_klein.jpg" alt="Eine Mann im weissen Hemd." loading="eager"
                 class="rounded-lg md:w-1/2" />
             </picture>
             <div class="pt-4 text-center">
-              <ul>
-                Robert Mähr
-              </ul>
-              <ul class="font-thin">
-                Geschäftsführer
-              </ul>
-
+              <p>Robert Mähr</p>
+              <p class="font-thin">Geschäftsführer und Präsident des Verwaltungsrats</p>
             </div>
           </div>
           <div class="md:text-xl justify-center">
             <picture class="grid grid-cols-1 justify-items-center">
-              <source srcSet="/img/Alma_klein.avif" type="image/avif">
+              <source srcset="/img/Alma_klein.avif" type="image/avif">
               <img width="1080" height="1080" src="/img/Alma_klein.jpg" alt="Eine Frau im schwaren Blazer."
                 loading="eager" class="object-cover rounded-lg md:w-1/2" />
             </picture>
             <div class="pt-4 text-center">
-              <ul>
-                Alma Mähr
-              </ul>
-              <ul class="font-thin">
-                Projektleiterin
-              </ul>
-
+              <p>Alma Mähr</p>
+              <p class="font-thin">Mitglied des Verwaltungsrats</p>
+            </div>
+          </div>
+          <div class="md:text-xl justify-center">
+            <!-- Platzhalter: sobald Moritz_klein.jpg und Moritz_klein.avif in /img/ liegen, kann dieses
+                 div durch denselben <picture>-Block wie oben ersetzt werden. -->
+            <div class="grid grid-cols-1 justify-items-center">
+              <div
+                class="flex aspect-square w-1/2 items-center justify-center rounded-lg bg-red text-2xl font-medium text-white md:w-1/2"
+                aria-hidden="true">MM</div>
+            </div>
+            <div class="pt-4 text-center">
+              <p>Moritz Mähr</p>
+              <p class="font-thin">Mitglied des Verwaltungsrats</p>
             </div>
           </div>
         </div>
       </div>
     </section>
-    <footer class=" bg-red font-thin text-white text-sm">
-      <div class="px-4 pt-8">
-        <div class="flex flex-col-reverse justify-center md:justify-between pt-5 pb-10  lg:flex-row">
-          <div class="flex flex-col mb-3 space-y-2 lg:mb-0 sm:space-y-0 sm:space-x-5 sm:flex-row">
-            <p class="text-sm text-gray-600">
-              © Copyright 2023
-            </p>
-            <p class="text-sm text-gray-600">
-              <a href="https://mariobaronchelli.ch/" target="_blank" rel="noopener noreferrer">Foto: Mario Baronchelli</a>
-            </p>
-            <p class="text-sm text-gray-600">
-              <a href="/Baudokumentation/datenschutzerklärung-miag.pdf" target="_blank" rel="noopener noreferrer">Datenschutzerklärung</a>
-            </p>
-          </div>
 
-          <ul class="flex flex-col mb-3 space-y-2 lg:mb-0 sm:space-y-0 sm:space-x-5 sm:flex-row">
-            <li> <strong> Mähr Immobilien AG</strong></li>
-            <li>Blumenaustrasse 22
-            </li>
-            <li>9000 St. Gallen
-            </li>
-            <li>
-              <a href="https://www.uid.admin.ch/Detail.aspx?uid_id=CHE113519602"
-                class="text-sm text-gray-600 transition-colors duration-300 hover:text-deep-purple-accent-400">CHE-113.519.602</a>
-            </li>
-          </ul>
+
+    <!--Kontakt-->
+    <section id="Kontakt" class="overflow-hidden text-black overscroll-contain md:pt-6 pb-6 flex flex-wrap">
+      <div class="flex w-full  md:justify-start md:w-1/3 pt-10 px-2 md:px-8 md:pt-6 pb-6 ">
+        <div class=" pt-2 ">
+          <header>
+            <h2 class="scroll-mt-32 font-sans font-medium text-2xl pb-6">KONTAKT</h2>
+          </header>
+          <p class="md:text-xl font-base md:text-left "><span class="font-medium">Mähr Immobilien AG</span> <br>
+            Blumenaustrasse 22 <br>
+            9000 St. Gallen <br>
+            078 825 34 70 <br>
+            <a href="mailto:verwaltung@maehr-immobilien.ch" class="hover:italic">verwaltung@maehr-immobilien.ch</a>
+          </p>
         </div>
       </div>
-    </footer>
+    </section>
   </main>
-  <script src="https://unpkg.com/flowbite@1.5.3/dist/flowbite.js"></script>
+
+  <footer class="bg-red font-thin text-white text-sm">
+    <div class="px-4 py-8 md:px-8">
+      <h2 class="font-medium text-base pb-4">Impressum</h2>
+      <div class="flex flex-col gap-6 lg:flex-row lg:justify-between">
+        <address class="not-italic space-y-1">
+          <p class="font-medium">Mähr Immobilien AG</p>
+          <p>Blumenaustrasse 22, 9000 St. Gallen</p>
+          <p>
+            <a href="tel:+41788253470" class="hover:italic">078 825 34 70</a> ·
+            <a href="mailto:verwaltung@maehr-immobilien.ch" class="hover:italic">verwaltung@maehr-immobilien.ch</a>
+          </p>
+        </address>
+        <div class="space-y-1">
+          <p>Aktiengesellschaft mit Sitz in St. Gallen</p>
+          <p>Handelsregister des Kantons St. Gallen</p>
+          <p>UID/MWST-Nr.
+            <a href="https://www.uid.admin.ch/Detail.aspx?uid_id=CHE113519602" target="_blank"
+              rel="noopener noreferrer" class="underline hover:italic">CHE-113.519.602</a>
+          </p>
+        </div>
+        <div class="space-y-1">
+          <p>
+            <a href="/Baudokumentation/datenschutzerklärung-miag.pdf" target="_blank" rel="noopener noreferrer"
+              class="underline hover:italic">Datenschutzerklärung</a>
+          </p>
+          <p>
+            <a href="https://mariobaronchelli.ch/" target="_blank" rel="noopener noreferrer"
+              class="hover:italic">Foto: Mario Baronchelli</a>
+          </p>
+          <p class="text-white/80">© 2026 Mähr Immobilien AG</p>
+        </div>
+      </div>
+    </div>
+  </footer>
 </body>
 
 </html>
